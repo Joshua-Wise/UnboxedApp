@@ -1,0 +1,152 @@
+{
+  "failures" : [
+
+  ],
+  "files" : {
+    "attachments.attachments.zip.contents/email_1_data.csv" : {
+      "bytes" : 8,
+      "sha256" : "492d5ea496056f1a6a6592241032fab764c321596317930b4fa0e1e8bc3b7470"
+    },
+    "attachments.attachments.zip.contents/email_1_notes.txt" : {
+      "bytes" : 8,
+      "sha256" : "0f027a070ff5f1d34e3b762ddf9936ea7e9b6e41a54a9efee113909a007a482b"
+    },
+    "attachments.attachments.zip.contents/email_1_page.html" : {
+      "bytes" : 22,
+      "sha256" : "c3399e68cfedf691cdb7ba10325ad59601e4e356fddd93f8899d99ef4bde8927"
+    },
+    "attachments.attachments.zip.contents/email_2_large.png" : {
+      "bytes" : 499623,
+      "sha256" : "d34d9c60895ba9b2fce8c5a9652363bd40c332c83da39eea13b098e61ea1e575"
+    },
+    "attachments.attachments.zip.contents/email_2_small.png" : {
+      "bytes" : 3698,
+      "sha256" : "2fce94a21f54da8098f7f6cc9f238da179de4efc58bbfae6ff0e0c8f3fa061b0"
+    },
+    "attachments.attachments.zip.contents/email_3_after.txt" : {
+      "bytes" : 10,
+      "sha256" : "0f6203d23a9978df793873fe25ffe6147e957c1c259a2a3de123197fe53071d0"
+    },
+    "attachments.attachments.zip.contents/email_3_broken.png" : {
+      "bytes" : 12,
+      "sha256" : "5464533c9647b67eb320c40ccc5959537c09102ae75388f6a7675b433e745c9d"
+    },
+    "attachments.attachments.zip.contents/email_4_book.xlsx" : {
+      "bytes" : 8,
+      "sha256" : "6782340081088a7a2b096a8ebd832a2ae1036a79d755092183789521c91367a5"
+    },
+    "attachments.attachments.zip.contents/email_4_invite.ics" : {
+      "bytes" : 29,
+      "sha256" : "0df241e96809ff9d6ad10fd78a404f371f8d91e1ee68fd5903f5b1ad8fd2ba11"
+    },
+    "attachments.attachments.zip.contents/email_4_report.pdf" : {
+      "bytes" : 15,
+      "sha256" : "ef381f48344a471dcadc1393a10d82e85dcfaca7c500a6e17f48f358b701c1f4"
+    },
+    "attachments.attachments.zip.contents/email_5_attachment-1.eml" : {
+      "bytes" : 54,
+      "sha256" : "2352503fb68b1a9e9e688ce48f609671cd92ac6a381a3dfa74d98312582037a2"
+    },
+    "attachments.attachments.zip.contents/email_6_same_2.bin" : {
+      "bytes" : 1,
+      "sha256" : "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    "attachments.attachments.zip.contents/email_6_same_3.bin" : {
+      "bytes" : 1,
+      "sha256" : "dbc1b4c900ffe48d575b5da5c638040125f65db0fe3e24494b76ea986457d986"
+    },
+    "attachments.attachments.zip.contents/email_6_same.bin" : {
+      "bytes" : 1,
+      "sha256" : "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "attachments.attachments.zip.contents/email_7_attachment-1.pdf" : {
+      "bytes" : 4,
+      "sha256" : "315d429b7714cedb6ad04ac31240145257692630457f3c88253c5beceac76027"
+    },
+    "attachments.attachments.zip.contents/email_7_attachment-2.jpg" : {
+      "bytes" : 1,
+      "sha256" : "2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881"
+    },
+    "attachments.attachments.zip.contents/email_7_attachment-3.txt" : {
+      "bytes" : 7,
+      "sha256" : "f47f1b759cc8736a650fe1a26940dd801908fd4734f67b381db565a00c40af05"
+    },
+    "attachments.attachments.zip.contents/email_7_attachment-4.bin" : {
+      "bytes" : 1,
+      "sha256" : "a1fce4363854ff888cff4b8e7875d600c2682390412a8cf79b37d0b11148b0fa"
+    },
+    "attachments.attachments.zip.contents/email_8_abs.bin" : {
+      "bytes" : 1,
+      "sha256" : "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35"
+    },
+    "attachments.attachments.zip.contents/email_8_escape.bin" : {
+      "bytes" : 1,
+      "sha256" : "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+    },
+    "attachments.attachments.zip.contents/email_8_nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn" : {
+      "bytes" : 1,
+      "sha256" : "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
+    },
+    "attachments.attachments.zip.contents/email_8_untitled" : {
+      "bytes" : 1,
+      "sha256" : "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce"
+    },
+    "attachments.attachments.zip.contents/email_9_déjà.bin" : {
+      "bytes" : 1,
+      "sha256" : "7902699be42c8a8e46fbbb4501726517e86b22c56a189f7625a6da49081b2451"
+    },
+    "attachments.attachments.zip.contents/email_9_long nameé.bin" : {
+      "bytes" : 1,
+      "sha256" : "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683"
+    },
+    "attachments.attachments.zip.contents/email_9_résumé.bin" : {
+      "bytes" : 1,
+      "sha256" : "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d"
+    },
+    "attachments.attachments.zip.contents/email_10_alone.bin" : {
+      "bytes" : 1,
+      "sha256" : "2c624232cdd221771294dfbb310aca000a0df6ac8b66b696d90ef06fdefb64a3"
+    },
+    "attachments.attachments.zip.contents/email_11_named.txt" : {
+      "bytes" : 23,
+      "sha256" : "559b1c81c9b73f232f7ac11ea11045750f1c5ef2dbb373c4359f10a7b9b55619"
+    },
+    "attachments.attachments.zip.contents/email_12_long.txt" : {
+      "bytes" : 6011,
+      "sha256" : "752be4b9d6807407405c9ade4ff99679b3e24e34cd0fcf8223381bc0027fe58c"
+    },
+    "attachments.attachments.zip.contents/email_13_exact.txt" : {
+      "bytes" : 5000,
+      "sha256" : "6735ad9f2e97ef671a692791f3c4a075723d91c7f9c4ee1df5f2bc7ef87dc76d"
+    },
+    "attachments.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 13,
+      "text" : [
+        "Email 1: Text files\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nAttachments: notes.txt, data.csv, page.html\nMessage:\nSee attached.",
+        "Email 2: Images\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nAttachments: small.png, large.png\nMessage:\nSee attached.",
+        "Email 3: Corrupt image\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nAttachments: broken.png, after.txt\nMessage:\nSee attached.",
+        "Email 4: Other files\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nAttachments: report.pdf, book.xlsx, invite.ics\nMessage:\nSee attached.",
+        "Email 5: Forwarded message\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nAttachments: attachment-1.eml\nMessage:\nSee attached.",
+        "Email 6: Same names\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nAttachments: same.bin, same.bin, same.bin\nMessage:\nSee attached.",
+        "Email 7: Unnamed\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nAttachments: attachment-1.pdf, attachment-2.jpg, attachment-3.txt, attachment-4.bin\nMessage:\nSee attached.",
+        "Email 8: Unsafe names\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nAttachments: ../../escape.bin, /etc/abs.bin, ..,\nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn\nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn\nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn\nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.bin\nMessage:\nSee attached.",
+        "Email 9: Encoded names\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nAttachments: résumé.bin, long nameé.bin, déjà.bin\nMessage:\nSee attached.",
+        "Email 10: Only an attachment\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nAttachments: alone.bin\nMessage:\n(No content)",
+        "Email 11: Inline text with a name\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nAttachments: named.txt\nMessage:\nShown in the body",
+        "Email 12: Text over the merge limit\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nAttachments: long.txt\nMessage:\nSee attached.",
+        "Email 13: Text at the merge limit\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nAttachments: exact.txt\nMessage:\nSee attached."
+      ],
+      "title" : "attachments"
+    }
+  },
+  "pageCount" : 13,
+  "pdfCount" : 1,
+  "unsavedArchive" : false,
+  "warnings" : [
+
+  ]
+}

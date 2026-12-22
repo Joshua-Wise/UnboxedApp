@@ -1,0 +1,43 @@
+{
+  "macOS" : "Version 26.7.1 (Build 25G241)",
+  "pages" : {
+    "multipart-crlf.zip.contents/000001_Alternative_2024-01-15_Alex Sender.pdf" : [
+      "4f55e9d2cd6ab769c7a1aca91cffc65fcc970877d245220c54a0e70cb55883e8"
+    ],
+    "multipart-crlf.zip.contents/000002_Alternative with invite_2024-01-15_Alex Sender.pdf" : [
+      "57335c42f8e1bd3a150120b6d11b86bfdf2feae305348b3f0aa4bcf9077b17a8"
+    ],
+    "multipart-crlf.zip.contents/000003_Alternative plain only_2024-01-15_Alex Sender.pdf" : [
+      "704224d1fcd8b5a93d1207bd0a7b0421f8c4f65ad56711b8afa6dcfe3dc7caf4"
+    ],
+    "multipart-crlf.zip.contents/000004_Related_2024-01-15_Alex Sender.pdf" : [
+      "686ac0bd48a361bfceb80483e0a39860741f2106505c28e744b3144c096e20d7"
+    ],
+    "multipart-crlf.zip.contents/000005_Mixed, alternative, related_2024-01-15_Alex Sender.pdf" : [
+      "7899e7a1661376311d6628931ae6eac6a35261c3048d54dbc2309acf79f32274"
+    ],
+    "multipart-crlf.zip.contents/000006_Several bodies_2024-01-15_Alex Sender.pdf" : [
+      "cc834c97c3b19f94d25024253a355490cef5180ae805e5f52895e3de9aa1b9df"
+    ],
+    "multipart-crlf.zip.contents/000007_Missing closing boundary_2024-01-15_Alex Sender.pdf" : [
+      "75489990557abf6566e423f0fdbacbdfd574c8a344488fd017ea40b59f71937f"
+    ],
+    "multipart-crlf.zip.contents/000008_Boundary parameter missing_2024-01-15_Alex Sender.pdf" : [
+      "2e8970e8561b5361ca90e3a771e11cff88a8324bb852f2449e3c4589f0e0cc1f"
+    ],
+    "multipart-crlf.zip.contents/000009_Similar boundaries_2024-01-15_Alex Sender.pdf" : [
+      "de8459583d0c7014f5526e3cdeb509c80e83a415bdf8f931f30ef8f5226585e3"
+    ],
+    "multipart-crlf.zip.contents/000010_Too deep_2024-01-15_Alex Sender.pdf" : [
+      "9235e9b2c181c069ef50ad00532b1ef9675eb399915dff5b7fb9ad0967b31a5f",
+      "18d3b25c4957f407c6c32bab8bcf33868693d5fb52908ac2707f5f804204602e",
+      "2556d82324e362888ee32ab0535e37cacb8bf062b42e52bd81bb3c26f81cc3c6"
+    ],
+    "multipart-crlf.zip.contents/000011_Nested twenty levels_2024-01-15_Alex Sender.pdf" : [
+      "4f428be2176f38b5e442ed037918a96c478b52d2ed52dc669d0b7f145b5a4f27"
+    ],
+    "multipart-crlf.zip.contents/000012_Image as attachment referenced by cid_2024-01-15_Alex Sender.pdf" : [
+      "9b1295f195c6915fa241958c873c907a481a8a6c27c6681a30043d1955020513"
+    ]
+  }
+}

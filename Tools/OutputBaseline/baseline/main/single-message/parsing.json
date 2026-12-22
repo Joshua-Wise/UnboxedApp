@@ -1,0 +1,102 @@
+{
+  "emails" : 1,
+  "messages" : [
+    {
+      "attachments" : [
+
+      ],
+      "cc" : null,
+      "date" : "2024-01-15T16:00:00Z",
+      "dateString" : "Mon, 15 Jan 2024 10:00:00 -0600",
+      "fileIndex" : 0,
+      "formattedDate" : "2024-01-15 10:00:00",
+      "from" : "Alex Sender <alex@example.com>",
+      "id" : 1,
+      "length" : 160,
+      "offset" : 0,
+      "preferHTML" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "layout" : {
+          "firstAttemptStalled" : false,
+          "pages" : 1,
+          "stalled" : false,
+          "truncated" : false
+        },
+        "pdfContent" : {
+          "runs" : [
+            "0+13 HelveticaNeue-Bold@16.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=12.0",
+            "13+110 HelveticaNeue@10.0 color=0.333/0.333/0.333/1.000 align=0 indent=0.0/0.0 spacing=4.0",
+            "123+25 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "Raw message\n\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\n\nMessage:\nNo separator line at all\n"
+        },
+        "previewContent" : {
+          "runs" : [
+            "0+24 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "No separator line at all"
+        },
+        "segments" : [
+          {
+            "html" : false,
+            "text" : "No separator line at all\n\n"
+          }
+        ]
+      },
+      "preferPlain" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "segments" : [
+          {
+            "html" : false,
+            "text" : "No separator line at all\n\n"
+          }
+        ]
+      },
+      "senderName" : "Alex Sender",
+      "shortDate" : "2024-01-15",
+      "sourceFile" : "single-message",
+      "subject" : "Raw message",
+      "to" : "Robin Reader <robin@example.com>"
+    }
+  ],
+  "searches" : {
+    "<b>" : [
+
+    ],
+    "body" : [
+
+    ],
+    "CAFE" : [
+
+    ],
+    "needle-attached" : [
+
+    ],
+    "needle-copy" : [
+
+    ],
+    "needle-early" : [
+
+    ],
+    "needle-late" : [
+
+    ],
+    "needle-split" : [
+
+    ],
+    "tail-marker" : [
+
+    ]
+  },
+  "skipped" : 0
+}

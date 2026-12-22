@@ -1,0 +1,56 @@
+{
+  "macOS" : "Version 26.7.1 (Build 25G241)",
+  "pages" : {
+    "html.zip.contents/000001_Styles_2024-01-15_Alex Sender.pdf" : [
+      "d233389f2618549812ed57cf4858ccb282d4060f8bda0728bf2a039dee124af4"
+    ],
+    "html.zip.contents/000002_Links_2024-01-15_Alex Sender.pdf" : [
+      "5326f012bd0f8f5a717ef957946626fce304ad1b34d3c0092016bc88474ce108"
+    ],
+    "html.zip.contents/000003_Lists_2024-01-15_Alex Sender.pdf" : [
+      "d886bb5b45f6e0f5a3441c693258393307482fab634146e2614795e70a08bccf"
+    ],
+    "html.zip.contents/000004_Quotes_2024-01-15_Alex Sender.pdf" : [
+      "e74b809513c4c09d86482799d8fa9399a6cf0659ee2363ddf5a3b438decca127"
+    ],
+    "html.zip.contents/000005_Data table_2024-01-15_Alex Sender.pdf" : [
+      "680296e3f63abd9e6d2d17ec7d90ce804bd2dedb69305c9b65f68a712888bba6"
+    ],
+    "html.zip.contents/000006_Wide table_2024-01-15_Alex Sender.pdf" : [
+      "b60f99aebc10bfd081afa1671851942ff1966956b0bfeeba710b4a8815bdcf66"
+    ],
+    "html.zip.contents/000007_Layout table_2024-01-15_Alex Sender.pdf" : [
+      "e0737fcce96686578978bec787459a02014937d343747b89588f713128b41379"
+    ],
+    "html.zip.contents/000008_Hidden content_2024-01-15_Alex Sender.pdf" : [
+      "110ef84bc9ad2c183d23635314fa68bfad4298c4bf899c1ecb4288736b5dc12d"
+    ],
+    "html.zip.contents/000009_Skipped elements_2024-01-15_Alex Sender.pdf" : [
+      "d135b5afefa5412c2fc2d27e62a722b590c6fdc05f48b5afdab0a30ee4a6b907"
+    ],
+    "html.zip.contents/000010_Entities_2024-01-15_Alex Sender.pdf" : [
+      "83bd3bd243d869f6252bb2c48570c9269dada092ce6ddd8101cc0988e2026e4c"
+    ],
+    "html.zip.contents/000011_Images_2024-01-15_Alex Sender.pdf" : [
+      "42f619c6ac0ee81a62de6907197b456d247135b3bc06c74efe32fbc083de6db7"
+    ],
+    "html.zip.contents/000012_Malformed_2024-01-15_Alex Sender.pdf" : [
+      "94e783fea6324340ccb6710a12792c360a5acee964b919120db1f5a926a7a96e"
+    ],
+    "html.zip.contents/000013_Comments_2024-01-15_Alex Sender.pdf" : [
+      "0e58c2e320500bda12c6f78939e3e168182724d9580ad8051239cb8bcb48f226"
+    ],
+    "html.zip.contents/000014_Deeply nested_2024-01-15_Alex Sender.pdf" : [
+      "b7891c50ffdb25fa39ad021718de38581a8ddf93d20911f7a8ecd6c177cdd151"
+    ],
+    "html.zip.contents/000015_Breaks_2024-01-15_Alex Sender.pdf" : [
+      "5a8fdb033c38c77f525c70a1e0fca2f2aa646901718f1a2bc87b159387aade4d"
+    ],
+    "html.zip.contents/000016_Right to left_2024-01-15_Alex Sender.pdf" : [
+      "b4246b925c826f8988e0bab303a7e1e48c36d2363776e772e97ae5ba50d72749"
+    ],
+    "html.zip.contents/000017_Empty HTML_2024-01-15_Alex Sender.pdf" : [
+      "1224123a124b3e4fe6eae648b07b6d13724a25c56edd69e2c917a98583374527"
+    ]
+  }
+}

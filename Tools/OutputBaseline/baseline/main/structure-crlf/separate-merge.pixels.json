@@ -1,0 +1,29 @@
+{
+  "macOS" : "Version 26.7.1 (Build 25G241)",
+  "pages" : {
+    "structure-crlf.zip.contents/000001_First_2024-01-15_Alex Sender.pdf" : [
+      "4a6299c68df42914b427e7ca4aea15f909b575ea055993eedbbd2c22c72136d3"
+    ],
+    "structure-crlf.zip.contents/000002_Second_2024-01-15_Alex Sender.pdf" : [
+      "aa920f1b249d24a9f8fd2ea0a27f322771a72734754660656b9a32794e527792"
+    ],
+    "structure-crlf.zip.contents/000003_Separator without a time_2024-01-15_Alex Sender.pdf" : [
+      "6fd4dc49a8dc15ff5f0aaebf25993705b9bdf1110b821a9226f6e22c10eecf27"
+    ],
+    "structure-crlf.zip.contents/000004_Third_2024-01-15_Alex Sender.pdf" : [
+      "1a9a0cf4c197aabd850d8c3e4abed7cf4c67e5d4162afc5a1fb873f1cdad5320"
+    ],
+    "structure-crlf.zip.contents/000005_(No Subject)_untitled_untitled.pdf" : [
+      "4cb3648934087024a36619654c9b116a00f35592952371f23403b904048dd36a"
+    ],
+    "structure-crlf.zip.contents/000006_Empty body_2024-01-15_Alex Sender.pdf" : [
+      "7a6b9caaec3f1e36ac0acf9280a914ce48d0c8c045039752088ffa7bc9e4a93c"
+    ],
+    "structure-crlf.zip.contents/000007_No blank line after headers_2024-01-15_Alex Sender.pdf" : [
+      "829aff8f58f1a0186afb742f36b24b5be9b107a5aa4e0ee3efea6adfe5e59551"
+    ],
+    "structure-crlf.zip.contents/000008_Last_2024-01-15_Alex Sender.pdf" : [
+      "c6a81e3052fa11bbe45e3161ac5cdef809aff2d62d1e4edbb728c373693d187c"
+    ]
+  }
+}

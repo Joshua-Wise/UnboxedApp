@@ -1,0 +1,52 @@
+{
+  "macOS" : "Version 26.7.1 (Build 25G241)",
+  "pages" : {
+    "headers.zip.contents/000001_A subject that is folded across three lines_2024-01-15_Alex Sender.pdf" : [
+      "49af21359489c98cda0bcbb7546f500a9551837e5d19619b5d8e57e585dc151f"
+    ],
+    "headers.zip.contents/000002_Café menu and 日本語_2024-01-15_Renée.pdf" : [
+      "8db16e7282ac5ae2ac3d1b4616d8347a4e910d91542268fbe8480dd8b63ae6f5"
+    ],
+    "headers.zip.contents/000003_😀 split emoji_2024-01-15_Alex Sender.pdf" : [
+      "db84ba7685f5c8b7affe43c8264c63cc7a18855d26f145838937d9133aa6eceb"
+    ],
+    "headers.zip.contents/000004_odd charset =_broken_2024-01-15_Alex Sender.pdf" : [
+      "273e59a8725bbf6c114f40a9348f642bbc025e039fc15fb7e9b5a8d7da797264"
+    ],
+    "headers.zip.contents/000005_Copies_2024-01-15_Alex Sender.pdf" : [
+      "00aaa7d6f873c12b7a9e4d8f0b0267198878930f297e286d9149ca6f8502edb9"
+    ],
+    "headers.zip.contents/000006_Duplicate headers_2024-01-15_Alex Sender.pdf" : [
+      "5cec1649e44dec44353e6c1bbbb6495c40a461e49a0d865a43ab2688621bf617"
+    ],
+    "headers.zip.contents/000007_(No Subject)_2024-01-15_Alex Sender.pdf" : [
+      "f6a5613d3e8ba45ba4da459b296359dea8d93f55ca6ed457a58af68a2d554d23"
+    ],
+    "headers.zip.contents/000008_(No Subject)_2024-01-15_Alex Sender.pdf" : [
+      "77444dfb83bc8cb75097baa5db2059118ae98ed7aa93feabebba6132e07dd3f3"
+    ],
+    "headers.zip.contents/000009_No sender or recipient_2024-01-15_untitled.pdf" : [
+      "5eb14ae097098780790f197817e2353725483fe05a984a42e801606556a631dd"
+    ],
+    "headers.zip.contents/000010_Bare address_2024-01-15_bare@example.com.pdf" : [
+      "5c5682c90c6809133386d74ae4c2863591ab01185dd0c2a65d444335ab0b0856"
+    ],
+    "headers.zip.contents/000011_Quoted name_2024-01-15_Last, First.pdf" : [
+      "26241693a1229fcb019a4c2fe9d798556f884b71634fa342f4abf7e4fb2566aa"
+    ],
+    "headers.zip.contents/000012_Unsafe _ file _ name_ _x_ ___2024-01-15_Alex Sender.pdf" : [
+      "7dcc472ac32dc9a6b68a26c94d4e6fd15149924517161598e97e5accce290af8"
+    ],
+    "headers.zip.contents/000013_Long subject subject subject subject subject subje_2024-01-15_Alex Sender.pdf" : [
+      "7b78f5c33d0041f29673b46f29fe01560ffccde60dfd191d897a89a90040398b"
+    ],
+    "headers.zip.contents/000014_Raw 8-bit éè_2024-01-15_café@example.com.pdf" : [
+      "423a0b8eaa46f034a959182c8e67535c92f10eaf6152a9cbd1004e7602524e4f"
+    ],
+    "headers.zip.contents/000015_Huge header_2024-01-15_Alex Sender.pdf" : [
+      "1bb94a06ea4fdf2f8fda34b1e97588b6c57e6cdd91846fde7b7b45fa54c146b6",
+      "0e05b1545feb8f8df2202156e68f7d9af1a8f1b94a462e667edc1a0a0b8cfeae",
+      "37e197ca95fead1be0f3e1a02e83afbb2c9f3c993d53336a26e25c52ad533f1a"
+    ]
+  }
+}

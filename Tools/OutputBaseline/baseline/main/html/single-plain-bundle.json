@@ -1,0 +1,45 @@
+{
+  "failures" : [
+
+  ],
+  "files" : {
+    "html.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+        "page 2 Link https://example.com/path?a=1&b=2 at 75.30,582.14 32.60x12.28",
+        "page 2 Link mailto:a@example.com at 113.46,582.14 18.34x12.28",
+        "page 2 Link https://example.com/with%20space at 167.92,582.14 27.04x12.28",
+        "page 2 Link https://example.com/long at 235.15,582.14 322.85x12.28",
+        "page 2 Link https://example.com/long at 54.00,545.58 504.00x36.56",
+        "page 2 Link https://example.com/long at 54.00,533.30 462.96x12.28"
+      ],
+      "pages" : 17,
+      "text" : [
+        "Email 1: Styles\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nHeading one\nTwo\nThree\nFive\nbold italic under strike code both small big x2\nStyled\nWhite text\nFont tag mono bold\nRight\npre formatted\ntext\n────────────────────────────────────────\nafter rule",
+        "Email 2: Links\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nVisit the site, mail, script, space, relative.\na long link that wraps over several lines a long link that wraps over several lines a long link that wraps over\nseveral lines a long link that wraps over several lines a long link that wraps over several lines a long link that\nwraps over several lines a long link that wraps over several lines a long link that wraps over several lines",
+        "Email 3: Lists\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\n• One\n• Two\n• Nested\n5. Five\n6. Six\n• Orphan\nTerm\nDefinition",
+        "Email 4: Quotes\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nReply\nLevel one\nLevel two\nOn Monday, Alex wrote:",
+        "Email 5: Data table\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nBefore\nName Score\nAnn 10\nBob 7\n8\nTotal\nAfter",
+        "Email 6: Wide table\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nc0\nc1\nc2\nc3\nc4\nc5\nc6\nc7\nc8\nc9\nc10\nc11\nc12\nc13",
+        "Email 7: Layout table\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nA long cell. A long cell. A long cell. A long cell. A long cell. A long cell. A long cell. A long cell. A long cell. A long\nMessage:\nLeft Right\ncell.\nNext\ninner",
+        "Email 8: Hidden content\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nVisible",
+        "Email 9: Skipped elements\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nKept",
+        "Email 10: Entities\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\n& <tag> \"q\" © € — — – &bogus; &amp; AT&T é � softhyphen zerowidth",
+        "Email 11: Images\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\n[tiny][Remote picture][broken]",
+        "Email 12: Malformed\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nUnclosed bold both\nnext line\n5 < 6 and 7 > 3 <3",
+        "Email 13: Comments\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nOne\nTwo",
+        "Email 14: Deeply nested\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\ndeep",
+        "Email 15: Breaks\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\na\nb\nc\nd\ne\nf",
+        "Email 16: Right to left\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nmixed ابحرم\nםולש",
+        "Email 17: Empty HTML\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\n(No content)"
+      ],
+      "title" : "html"
+    }
+  },
+  "pageCount" : 17,
+  "pdfCount" : 1,
+  "unsavedArchive" : false,
+  "warnings" : [
+
+  ]
+}

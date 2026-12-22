@@ -1,0 +1,1323 @@
+{
+  "emails" : 17,
+  "messages" : [
+    {
+      "attachments" : [
+
+      ],
+      "cc" : null,
+      "date" : "2024-01-15T16:00:00Z",
+      "dateString" : "Mon, 15 Jan 2024 10:00:00 -0600",
+      "fileIndex" : 0,
+      "formattedDate" : "2024-01-15 10:00:00",
+      "from" : "Alex Sender <alex@example.com>",
+      "id" : 1,
+      "length" : 714,
+      "offset" : 0,
+      "preferHTML" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "layout" : {
+          "firstAttemptStalled" : false,
+          "pages" : 1,
+          "stalled" : false,
+          "truncated" : false
+        },
+        "pdfContent" : {
+          "runs" : [
+            "0+8 HelveticaNeue-Bold@16.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=12.0",
+            "8+110 HelveticaNeue@10.0 color=0.333/0.333/0.333/1.000 align=0 indent=0.0/0.0 spacing=4.0",
+            "118+11 HelveticaNeue-Bold@16.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "129+5 HelveticaNeue-Bold@14.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "134+7 HelveticaNeue-Bold@12.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "141+6 HelveticaNeue-Bold@11.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "147+6 HelveticaNeue-Bold@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "153+1 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "154+6 HelveticaNeue-Italic@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "160+1 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "161+5 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 underline=1 align=4 indent=0.0/0.0 spacing=0.0",
+            "166+1 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "167+6 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 strike=1 align=4 indent=0.0/0.0 spacing=0.0",
+            "173+1 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "174+4 Menlo-Regular@9.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "178+1 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "179+4 HelveticaNeue-BoldItalic@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "183+1 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "184+5 HelveticaNeue@8.5 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "189+1 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "190+3 HelveticaNeue@12.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "193+2 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "195+1 HelveticaNeue@8.5 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "196+8 HelveticaNeue@16.5 color=0.800/0.000/0.000/1.000 align=1 indent=0.0/0.0 spacing=0.0",
+            "204+12 HelveticaNeue@10.0 color=0.200/0.200/0.200/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "216+10 HelveticaNeue@14.0 color=0.000/0.000/1.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "226+1 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "227+9 Menlo-Bold@9.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "236+7 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=2 indent=0.0/0.0 spacing=0.0",
+            "243+24 Menlo-Regular@9.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "267+42 HelveticaNeue@10.0 color=0.700/0.700/0.700/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "309+11 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "320+1 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "Styles\n\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\n\nMessage:\nHeading one\n\nTwo\n\nThree\n\nFive\n\nbold italic under strike code both small big x2\n\nStyled\n\nWhite text\n\nFont tag mono bold\n\nRight\n\npre  formatted\n   text\n\n────────────────────────────────────────\nafter rule\n"
+        },
+        "previewContent" : {
+          "runs" : [
+            "0+11 HelveticaNeue-Bold@21.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "11+5 HelveticaNeue-Bold@18.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "16+7 HelveticaNeue-Bold@15.5 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "23+6 HelveticaNeue-Bold@14.5 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "29+6 HelveticaNeue-Bold@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "35+1 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "36+6 HelveticaNeue-Italic@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "42+1 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "43+5 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 underline=1 align=4 indent=0.0/0.0 spacing=0.0",
+            "48+1 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "49+6 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 strike=1 align=4 indent=0.0/0.0 spacing=0.0",
+            "55+1 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "56+4 Menlo-Regular@11.700000000000001 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "60+1 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "61+4 HelveticaNeue-BoldItalic@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "65+1 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "66+5 HelveticaNeue@11.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "71+1 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "72+3 HelveticaNeue@15.5 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "75+2 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "77+1 HelveticaNeue@11.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "78+8 HelveticaNeue@21.5 color=0.800/0.000/0.000/1.000 align=1 indent=0.0/0.0 spacing=0.0",
+            "86+12 HelveticaNeue@13.0 color=0.200/0.200/0.200/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "98+10 HelveticaNeue@18.0 color=0.000/0.000/1.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "108+1 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "109+9 Menlo-Bold@11.700000000000001 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "118+7 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=2 indent=0.0/0.0 spacing=0.0",
+            "125+24 Menlo-Regular@11.700000000000001 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "149+42 HelveticaNeue@13.0 color=0.700/0.700/0.700/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "191+11 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0"
+          ],
+          "text" : "Heading one\n\nTwo\n\nThree\n\nFive\n\nbold italic under strike code both small big x2\n\nStyled\n\nWhite text\n\nFont tag mono bold\n\nRight\n\npre  formatted\n   text\n\n────────────────────────────────────────\nafter rule"
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : "<h1>Heading one</h1><h2>Two</h2><h3>Three</h3><h5>Five</h5><p><b>bold</b> <i>italic</i> <u>under</u> <s>strike</s> <code>code</code> <b><i>both</i></b> <small>small</small> <big>big</big> x<sub>2</sub></p><p style=\"color:#c00;font-size:18pt;text-align:center\">Styled</p><p style=\"color:white\">White text</p><p><font color=\"blue\" size=\"5\">Font tag</font> <span style=\"font-weight:700;font-family:Courier\">mono bold</span></p><p align=right>Right</p><pre>pre  formatted\n   text</pre><hr>after rule\n\n"
+          }
+        ]
+      },
+      "preferPlain" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : "<h1>Heading one</h1><h2>Two</h2><h3>Three</h3><h5>Five</h5><p><b>bold</b> <i>italic</i> <u>under</u> <s>strike</s> <code>code</code> <b><i>both</i></b> <small>small</small> <big>big</big> x<sub>2</sub></p><p style=\"color:#c00;font-size:18pt;text-align:center\">Styled</p><p style=\"color:white\">White text</p><p><font color=\"blue\" size=\"5\">Font tag</font> <span style=\"font-weight:700;font-family:Courier\">mono bold</span></p><p align=right>Right</p><pre>pre  formatted\n   text</pre><hr>after rule\n\n"
+          }
+        ]
+      },
+      "senderName" : "Alex Sender",
+      "shortDate" : "2024-01-15",
+      "sourceFile" : "html",
+      "subject" : "Styles",
+      "to" : "Robin Reader <robin@example.com>"
+    },
+    {
+      "attachments" : [
+
+      ],
+      "cc" : null,
+      "date" : "2024-01-15T16:00:00Z",
+      "dateString" : "Mon, 15 Jan 2024 10:00:00 -0600",
+      "fileIndex" : 0,
+      "formattedDate" : "2024-01-15 10:00:00",
+      "from" : "Alex Sender <alex@example.com>",
+      "id" : 2,
+      "length" : 841,
+      "offset" : 714,
+      "preferHTML" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "layout" : {
+          "firstAttemptStalled" : false,
+          "pages" : 1,
+          "stalled" : false,
+          "truncated" : false
+        },
+        "pdfContent" : {
+          "runs" : [
+            "0+7 HelveticaNeue-Bold@16.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=12.0",
+            "7+110 HelveticaNeue@10.0 color=0.333/0.333/0.333/1.000 align=0 indent=0.0/0.0 spacing=4.0",
+            "117+6 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "123+8 HelveticaNeue@10.0 color=0.000/0.400/0.800/1.000 underline=1 link=https://example.com/path?a=1&b=2 align=4 indent=0.0/0.0 spacing=0.0",
+            "131+2 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "133+4 HelveticaNeue@10.0 color=0.000/0.400/0.800/1.000 underline=1 link=mailto:a@example.com align=4 indent=0.0/0.0 spacing=0.0",
+            "137+10 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "147+5 HelveticaNeue@10.0 color=0.000/0.400/0.800/1.000 underline=1 link=https://example.com/with%20space align=4 indent=0.0/0.0 spacing=0.0",
+            "152+11 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "163+337 HelveticaNeue@10.0 color=0.000/0.400/0.800/1.000 underline=1 link=https://example.com/long align=4 indent=0.0/0.0 spacing=0.0",
+            "500+1 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "Links\n\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\n\nMessage:\nVisit the site, mail, script, space, relative.\n\na long link that wraps over several lines a long link that wraps over several lines a long link that wraps over several lines a long link that wraps over several lines a long link that wraps over several lines a long link that wraps over several lines a long link that wraps over several lines a long link that wraps over several lines\n"
+        },
+        "previewContent" : {
+          "runs" : [
+            "0+6 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "6+8 HelveticaNeue@13.0 color=0.000/0.400/0.800/1.000 underline=1 link=https://example.com/path?a=1&b=2 align=4 indent=0.0/0.0 spacing=0.0",
+            "14+2 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "16+4 HelveticaNeue@13.0 color=0.000/0.400/0.800/1.000 underline=1 link=mailto:a@example.com align=4 indent=0.0/0.0 spacing=0.0",
+            "20+10 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "30+5 HelveticaNeue@13.0 color=0.000/0.400/0.800/1.000 underline=1 link=https://example.com/with%20space align=4 indent=0.0/0.0 spacing=0.0",
+            "35+11 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "46+337 HelveticaNeue@13.0 color=0.000/0.400/0.800/1.000 underline=1 link=https://example.com/long align=4 indent=0.0/0.0 spacing=0.0"
+          ],
+          "text" : "Visit the site, mail, script, space, relative.\n\na long link that wraps over several lines a long link that wraps over several lines a long link that wraps over several lines a long link that wraps over several lines a long link that wraps over several lines a long link that wraps over several lines a long link that wraps over several lines a long link that wraps over several lines"
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : "<p>Visit <a href=\"https://example.com/path?a=1&amp;b=2\">the site</a>, <a href=\"mailto:a@example.com\">mail</a>, <a href=\"javascript:void(0)\">script</a>, <a href=\"https://example.com/with space\">space</a>, <a href=\"/relative\">relative</a>.</p><p><a href=\"https://example.com/long\">a long link that wraps over several lines a long link that wraps over several lines a long link that wraps over several lines a long link that wraps over several lines a long link that wraps over several lines a long link that wraps over several lines a long link that wraps over several lines a long link that wraps over several lines </a></p>\n\n"
+          }
+        ]
+      },
+      "preferPlain" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : "<p>Visit <a href=\"https://example.com/path?a=1&amp;b=2\">the site</a>, <a href=\"mailto:a@example.com\">mail</a>, <a href=\"javascript:void(0)\">script</a>, <a href=\"https://example.com/with space\">space</a>, <a href=\"/relative\">relative</a>.</p><p><a href=\"https://example.com/long\">a long link that wraps over several lines a long link that wraps over several lines a long link that wraps over several lines a long link that wraps over several lines a long link that wraps over several lines a long link that wraps over several lines a long link that wraps over several lines a long link that wraps over several lines </a></p>\n\n"
+          }
+        ]
+      },
+      "senderName" : "Alex Sender",
+      "shortDate" : "2024-01-15",
+      "sourceFile" : "html",
+      "subject" : "Links",
+      "to" : "Robin Reader <robin@example.com>"
+    },
+    {
+      "attachments" : [
+
+      ],
+      "cc" : null,
+      "date" : "2024-01-15T16:00:00Z",
+      "dateString" : "Mon, 15 Jan 2024 10:00:00 -0600",
+      "fileIndex" : 0,
+      "formattedDate" : "2024-01-15 10:00:00",
+      "from" : "Alex Sender <alex@example.com>",
+      "id" : 3,
+      "length" : 365,
+      "offset" : 1555,
+      "preferHTML" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "layout" : {
+          "firstAttemptStalled" : false,
+          "pages" : 1,
+          "stalled" : false,
+          "truncated" : false
+        },
+        "pdfContent" : {
+          "runs" : [
+            "0+7 HelveticaNeue-Bold@16.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=12.0",
+            "7+110 HelveticaNeue@10.0 color=0.333/0.333/0.333/1.000 align=0 indent=0.0/0.0 spacing=4.0",
+            "117+11 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=16.0/16.0 spacing=0.0",
+            "128+9 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=32.0/32.0 spacing=0.0",
+            "137+26 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=16.0/16.0 spacing=0.0",
+            "163+5 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "168+11 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=16.0/16.0 spacing=0.0",
+            "179+1 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "Lists\n\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\n\nMessage:\n• One\n• Two\n• Nested\n\n5. Five\n6. Six\n\n• Orphan\nTerm\nDefinition\n"
+        },
+        "previewContent" : {
+          "runs" : [
+            "0+11 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=16.0/16.0 spacing=0.0",
+            "11+9 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=32.0/32.0 spacing=0.0",
+            "20+26 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=16.0/16.0 spacing=0.0",
+            "46+5 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "51+11 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=16.0/16.0 spacing=0.0"
+          ],
+          "text" : "• One\n• Two\n• Nested\n\n5. Five\n6. Six\n\n• Orphan\nTerm\nDefinition"
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : "<ul><li>One<li>Two<ul><li>Nested</li></ul></li></ul><ol start=5><li>Five</li><li><p>Six</p></li></ol><li>Orphan</li><dl><dt>Term<dd>Definition</dl>\n\n"
+          }
+        ]
+      },
+      "preferPlain" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : "<ul><li>One<li>Two<ul><li>Nested</li></ul></li></ul><ol start=5><li>Five</li><li><p>Six</p></li></ol><li>Orphan</li><dl><dt>Term<dd>Definition</dl>\n\n"
+          }
+        ]
+      },
+      "senderName" : "Alex Sender",
+      "shortDate" : "2024-01-15",
+      "sourceFile" : "html",
+      "subject" : "Lists",
+      "to" : "Robin Reader <robin@example.com>"
+    },
+    {
+      "attachments" : [
+
+      ],
+      "cc" : null,
+      "date" : "2024-01-15T16:00:00Z",
+      "dateString" : "Mon, 15 Jan 2024 10:00:00 -0600",
+      "fileIndex" : 0,
+      "formattedDate" : "2024-01-15 10:00:00",
+      "from" : "Alex Sender <alex@example.com>",
+      "id" : 4,
+      "length" : 336,
+      "offset" : 1920,
+      "preferHTML" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "layout" : {
+          "firstAttemptStalled" : false,
+          "pages" : 1,
+          "stalled" : false,
+          "truncated" : false
+        },
+        "pdfContent" : {
+          "runs" : [
+            "0+8 HelveticaNeue-Bold@16.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=12.0",
+            "8+110 HelveticaNeue@10.0 color=0.333/0.333/0.333/1.000 align=0 indent=0.0/0.0 spacing=4.0",
+            "118+5 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "123+11 HelveticaNeue@10.0 color=0.400/0.400/0.400/1.000 align=4 indent=16.0/16.0 spacing=0.0",
+            "134+11 HelveticaNeue@10.0 color=0.400/0.400/0.400/1.000 align=4 indent=32.0/32.0 spacing=0.0",
+            "145+24 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "169+1 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "Quotes\n\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\n\nMessage:\nReply\n\nLevel one\n\nLevel two\n\nOn Monday, Alex wrote:\n"
+        },
+        "previewContent" : {
+          "runs" : [
+            "0+5 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "5+11 HelveticaNeue@13.0 color=0.400/0.400/0.400/1.000 align=4 indent=16.0/16.0 spacing=0.0",
+            "16+11 HelveticaNeue@13.0 color=0.400/0.400/0.400/1.000 align=4 indent=32.0/32.0 spacing=0.0",
+            "27+24 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0"
+          ],
+          "text" : "Reply\n\nLevel one\n\nLevel two\n\nOn Monday, Alex wrote:"
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : "<div>Reply</div><blockquote>Level one<blockquote>Level two</blockquote></blockquote><div>On Monday, Alex wrote:</div>\n\n"
+          }
+        ]
+      },
+      "preferPlain" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : "<div>Reply</div><blockquote>Level one<blockquote>Level two</blockquote></blockquote><div>On Monday, Alex wrote:</div>\n\n"
+          }
+        ]
+      },
+      "senderName" : "Alex Sender",
+      "shortDate" : "2024-01-15",
+      "sourceFile" : "html",
+      "subject" : "Quotes",
+      "to" : "Robin Reader <robin@example.com>"
+    },
+    {
+      "attachments" : [
+
+      ],
+      "cc" : null,
+      "date" : "2024-01-15T16:00:00Z",
+      "dateString" : "Mon, 15 Jan 2024 10:00:00 -0600",
+      "fileIndex" : 0,
+      "formattedDate" : "2024-01-15 10:00:00",
+      "from" : "Alex Sender <alex@example.com>",
+      "id" : 5,
+      "length" : 446,
+      "offset" : 2256,
+      "preferHTML" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "layout" : {
+          "firstAttemptStalled" : false,
+          "pages" : 1,
+          "stalled" : false,
+          "truncated" : false
+        },
+        "pdfContent" : {
+          "runs" : [
+            "0+12 HelveticaNeue-Bold@16.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=12.0",
+            "12+110 HelveticaNeue@10.0 color=0.333/0.333/0.333/1.000 align=0 indent=0.0/0.0 spacing=4.0",
+            "122+8 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "130+5 HelveticaNeue-Bold@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0 cell=t0of2r0+1c0+1 fill=0.940/0.940/0.940/1.000",
+            "135+6 HelveticaNeue-Bold@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0 cell=t0of2r0+1c1+1 fill=0.940/0.940/0.940/1.000",
+            "141+4 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0 cell=t0of2r1+1c0+1 fill=-",
+            "145+3 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0 cell=t0of2r1+1c1+1 fill=-",
+            "148+4 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0 cell=t0of2r2+2c0+1 fill=-",
+            "152+2 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0 cell=t0of2r2+1c1+1 fill=-",
+            "154+2 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0 cell=t0of2r3+1c1+1 fill=-",
+            "156+6 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0 cell=t0of2r4+1c0+2 fill=-",
+            "162+1 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0 cell=t0of2r5+1c0+1 fill=-",
+            "163+2 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0 cell=t0of2r5+1c1+1 fill=-",
+            "165+6 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "171+1 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "Data table\n\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\n\nMessage:\nBefore\n\nName\nScore\nAnn\n10\nBob\n7\n8\nTotal\n\n \n\nAfter\n"
+        },
+        "previewContent" : {
+          "runs" : [
+            "0+8 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "8+5 HelveticaNeue-Bold@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0 cell=t0of2r0+1c0+1 fill=0.940/0.940/0.940/1.000",
+            "13+6 HelveticaNeue-Bold@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0 cell=t0of2r0+1c1+1 fill=0.940/0.940/0.940/1.000",
+            "19+4 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0 cell=t0of2r1+1c0+1 fill=-",
+            "23+3 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0 cell=t0of2r1+1c1+1 fill=-",
+            "26+4 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0 cell=t0of2r2+2c0+1 fill=-",
+            "30+2 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0 cell=t0of2r2+1c1+1 fill=-",
+            "32+2 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0 cell=t0of2r3+1c1+1 fill=-",
+            "34+6 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0 cell=t0of2r4+1c0+2 fill=-",
+            "40+1 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0 cell=t0of2r5+1c0+1 fill=-",
+            "41+2 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0 cell=t0of2r5+1c1+1 fill=-",
+            "43+6 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0"
+          ],
+          "text" : "Before\n\nName\nScore\nAnn\n10\nBob\n7\n8\nTotal\n\n \n\nAfter"
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : "<p>Before</p><table border=1><tr><th>Name<th>Score</tr><tr><td>Ann<td>10</tr><tr><td rowspan=2>Bob</td><td>7</td></tr><tr><td>8</td></tr><tr><td colspan=2>Total</td></tr><tr><td></td><td>&nbsp;</td></tr></table><p>After</p>\n\n"
+          }
+        ]
+      },
+      "preferPlain" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : "<p>Before</p><table border=1><tr><th>Name<th>Score</tr><tr><td>Ann<td>10</tr><tr><td rowspan=2>Bob</td><td>7</td></tr><tr><td>8</td></tr><tr><td colspan=2>Total</td></tr><tr><td></td><td>&nbsp;</td></tr></table><p>After</p>\n\n"
+          }
+        ]
+      },
+      "senderName" : "Alex Sender",
+      "shortDate" : "2024-01-15",
+      "sourceFile" : "html",
+      "subject" : "Data table",
+      "to" : "Robin Reader <robin@example.com>"
+    },
+    {
+      "attachments" : [
+
+      ],
+      "cc" : null,
+      "date" : "2024-01-15T16:00:00Z",
+      "dateString" : "Mon, 15 Jan 2024 10:00:00 -0600",
+      "fileIndex" : 0,
+      "formattedDate" : "2024-01-15 10:00:00",
+      "from" : "Alex Sender <alex@example.com>",
+      "id" : 6,
+      "length" : 414,
+      "offset" : 2702,
+      "preferHTML" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "layout" : {
+          "firstAttemptStalled" : false,
+          "pages" : 1,
+          "stalled" : false,
+          "truncated" : false
+        },
+        "pdfContent" : {
+          "runs" : [
+            "0+12 HelveticaNeue-Bold@16.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=12.0",
+            "12+110 HelveticaNeue@10.0 color=0.333/0.333/0.333/1.000 align=0 indent=0.0/0.0 spacing=4.0",
+            "122+45 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "167+1 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "Wide table\n\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\n\nMessage:\nc0\nc1\nc2\nc3\nc4\nc5\nc6\nc7\nc8\nc9\nc10\nc11\nc12\nc13\n"
+        },
+        "previewContent" : {
+          "runs" : [
+            "0+45 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0"
+          ],
+          "text" : "c0\nc1\nc2\nc3\nc4\nc5\nc6\nc7\nc8\nc9\nc10\nc11\nc12\nc13"
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : "<table border=1><tr><td>c0</td><td>c1</td><td>c2</td><td>c3</td><td>c4</td><td>c5</td><td>c6</td><td>c7</td><td>c8</td><td>c9</td><td>c10</td><td>c11</td><td>c12</td><td>c13</td></tr></table>\n\n"
+          }
+        ]
+      },
+      "preferPlain" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : "<table border=1><tr><td>c0</td><td>c1</td><td>c2</td><td>c3</td><td>c4</td><td>c5</td><td>c6</td><td>c7</td><td>c8</td><td>c9</td><td>c10</td><td>c11</td><td>c12</td><td>c13</td></tr></table>\n\n"
+          }
+        ]
+      },
+      "senderName" : "Alex Sender",
+      "shortDate" : "2024-01-15",
+      "sourceFile" : "html",
+      "subject" : "Wide table",
+      "to" : "Robin Reader <robin@example.com>"
+    },
+    {
+      "attachments" : [
+
+      ],
+      "cc" : null,
+      "date" : "2024-01-15T16:00:00Z",
+      "dateString" : "Mon, 15 Jan 2024 10:00:00 -0600",
+      "fileIndex" : 0,
+      "formattedDate" : "2024-01-15 10:00:00",
+      "from" : "Alex Sender <alex@example.com>",
+      "id" : 7,
+      "length" : 517,
+      "offset" : 3116,
+      "preferHTML" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "layout" : {
+          "firstAttemptStalled" : false,
+          "pages" : 1,
+          "stalled" : false,
+          "truncated" : false
+        },
+        "pdfContent" : {
+          "runs" : [
+            "0+14 HelveticaNeue-Bold@16.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=12.0",
+            "14+110 HelveticaNeue@10.0 color=0.333/0.333/0.333/1.000 align=0 indent=0.0/0.0 spacing=4.0",
+            "124+149 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "273+6 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0 cell=t0of1r0+1c0+1 fill=-",
+            "279+1 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "Layout table\n\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\n\nMessage:\nLeft   Right\nA long cell. A long cell. A long cell. A long cell. A long cell. A long cell. A long cell. A long cell. A long cell. A long cell.\nNext\n\ninner\n\n"
+        },
+        "previewContent" : {
+          "runs" : [
+            "0+149 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "149+6 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0 cell=t0of1r0+1c0+1 fill=-"
+          ],
+          "text" : "Left   Right\nA long cell. A long cell. A long cell. A long cell. A long cell. A long cell. A long cell. A long cell. A long cell. A long cell.\nNext\n\ninner\n"
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : "<table><tr><td>Left</td><td>Right</td></tr><tr><td>A long cell. A long cell. A long cell. A long cell. A long cell. A long cell. A long cell. A long cell. A long cell. A long cell. </td><td>Next</td></tr></table><table><tr><td><table border=1><tr><td>inner</td></tr></table></td></tr></table>\n\n"
+          }
+        ]
+      },
+      "preferPlain" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : "<table><tr><td>Left</td><td>Right</td></tr><tr><td>A long cell. A long cell. A long cell. A long cell. A long cell. A long cell. A long cell. A long cell. A long cell. A long cell. </td><td>Next</td></tr></table><table><tr><td><table border=1><tr><td>inner</td></tr></table></td></tr></table>\n\n"
+          }
+        ]
+      },
+      "senderName" : "Alex Sender",
+      "shortDate" : "2024-01-15",
+      "sourceFile" : "html",
+      "subject" : "Layout table",
+      "to" : "Robin Reader <robin@example.com>"
+    },
+    {
+      "attachments" : [
+
+      ],
+      "cc" : null,
+      "date" : "2024-01-15T16:00:00Z",
+      "dateString" : "Mon, 15 Jan 2024 10:00:00 -0600",
+      "fileIndex" : 0,
+      "formattedDate" : "2024-01-15 10:00:00",
+      "from" : "Alex Sender <alex@example.com>",
+      "id" : 8,
+      "length" : 440,
+      "offset" : 3633,
+      "preferHTML" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "layout" : {
+          "firstAttemptStalled" : false,
+          "pages" : 1,
+          "stalled" : false,
+          "truncated" : false
+        },
+        "pdfContent" : {
+          "runs" : [
+            "0+16 HelveticaNeue-Bold@16.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=12.0",
+            "16+110 HelveticaNeue@10.0 color=0.333/0.333/0.333/1.000 align=0 indent=0.0/0.0 spacing=4.0",
+            "126+7 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "133+1 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "Hidden content\n\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\n\nMessage:\nVisible\n"
+        },
+        "previewContent" : {
+          "runs" : [
+            "0+7 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0"
+          ],
+          "text" : "Visible"
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : "<div style=\"display:none\">display none</div><span style=\"font-size:0\">zero size</span><p hidden>hidden attribute</p><p style=\"visibility:hidden\">invisible</p><div style=\"max-height:0px\">clipped</div><p>Visible</p>\n\n"
+          }
+        ]
+      },
+      "preferPlain" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : "<div style=\"display:none\">display none</div><span style=\"font-size:0\">zero size</span><p hidden>hidden attribute</p><p style=\"visibility:hidden\">invisible</p><div style=\"max-height:0px\">clipped</div><p>Visible</p>\n\n"
+          }
+        ]
+      },
+      "senderName" : "Alex Sender",
+      "shortDate" : "2024-01-15",
+      "sourceFile" : "html",
+      "subject" : "Hidden content",
+      "to" : "Robin Reader <robin@example.com>"
+    },
+    {
+      "attachments" : [
+
+      ],
+      "cc" : null,
+      "date" : "2024-01-15T16:00:00Z",
+      "dateString" : "Mon, 15 Jan 2024 10:00:00 -0600",
+      "fileIndex" : 0,
+      "formattedDate" : "2024-01-15 10:00:00",
+      "from" : "Alex Sender <alex@example.com>",
+      "id" : 9,
+      "length" : 504,
+      "offset" : 4073,
+      "preferHTML" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "layout" : {
+          "firstAttemptStalled" : false,
+          "pages" : 1,
+          "stalled" : false,
+          "truncated" : false
+        },
+        "pdfContent" : {
+          "runs" : [
+            "0+18 HelveticaNeue-Bold@16.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=12.0",
+            "18+110 HelveticaNeue@10.0 color=0.333/0.333/0.333/1.000 align=0 indent=0.0/0.0 spacing=4.0",
+            "128+4 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "132+1 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "Skipped elements\n\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\n\nMessage:\nKept\n"
+        },
+        "previewContent" : {
+          "runs" : [
+            "0+4 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0"
+          ],
+          "text" : "Kept"
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : "<head><title>Title text</title></head><style>p{color:red}</style><script>var a = '<p>no</p>';</script><svg><text>svg text</text></svg><select><option>option text</option></select><textarea>area text</textarea><object>object text</object><iframe>frame text</iframe><p>Kept</p>\n\n"
+          }
+        ]
+      },
+      "preferPlain" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : "<head><title>Title text</title></head><style>p{color:red}</style><script>var a = '<p>no</p>';</script><svg><text>svg text</text></svg><select><option>option text</option></select><textarea>area text</textarea><object>object text</object><iframe>frame text</iframe><p>Kept</p>\n\n"
+          }
+        ]
+      },
+      "senderName" : "Alex Sender",
+      "shortDate" : "2024-01-15",
+      "sourceFile" : "html",
+      "subject" : "Skipped elements",
+      "to" : "Robin Reader <robin@example.com>"
+    },
+    {
+      "attachments" : [
+
+      ],
+      "cc" : null,
+      "date" : "2024-01-15T16:00:00Z",
+      "dateString" : "Mon, 15 Jan 2024 10:00:00 -0600",
+      "fileIndex" : 0,
+      "formattedDate" : "2024-01-15 10:00:00",
+      "from" : "Alex Sender <alex@example.com>",
+      "id" : 10,
+      "length" : 373,
+      "offset" : 4577,
+      "preferHTML" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "layout" : {
+          "firstAttemptStalled" : false,
+          "pages" : 1,
+          "stalled" : false,
+          "truncated" : false
+        },
+        "pdfContent" : {
+          "runs" : [
+            "0+10 HelveticaNeue-Bold@16.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=12.0",
+            "10+110 HelveticaNeue@10.0 color=0.333/0.333/0.333/1.000 align=0 indent=0.0/0.0 spacing=4.0",
+            "120+66 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "186+1 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "Entities\n\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\n\nMessage:\n& <tag> \"q\" © € — — –  &bogus; &amp; AT&T é � softhyphen zerowidth\n"
+        },
+        "previewContent" : {
+          "runs" : [
+            "0+66 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0"
+          ],
+          "text" : "& <tag> \"q\" © € — — –  &bogus; &amp; AT&T é � softhyphen zerowidth"
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : "<p>&amp; &lt;tag&gt; &quot;q&quot; &copy; &euro; &#8212; &#x2014; &#150; &nbsp;&bogus; &amp;amp; AT&T &eacute; &#0; soft&shy;hyphen zero&#8203;width</p>\n\n"
+          }
+        ]
+      },
+      "preferPlain" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : "<p>&amp; &lt;tag&gt; &quot;q&quot; &copy; &euro; &#8212; &#x2014; &#150; &nbsp;&bogus; &amp;amp; AT&T &eacute; &#0; soft&shy;hyphen zero&#8203;width</p>\n\n"
+          }
+        ]
+      },
+      "senderName" : "Alex Sender",
+      "shortDate" : "2024-01-15",
+      "sourceFile" : "html",
+      "subject" : "Entities",
+      "to" : "Robin Reader <robin@example.com>"
+    },
+    {
+      "attachments" : [
+
+      ],
+      "cc" : null,
+      "date" : "2024-01-15T16:00:00Z",
+      "dateString" : "Mon, 15 Jan 2024 10:00:00 -0600",
+      "fileIndex" : 0,
+      "formattedDate" : "2024-01-15 10:00:00",
+      "from" : "Alex Sender <alex@example.com>",
+      "id" : 11,
+      "length" : 10685,
+      "offset" : 4950,
+      "preferHTML" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "layout" : {
+          "firstAttemptStalled" : false,
+          "pages" : 1,
+          "stalled" : false,
+          "truncated" : false
+        },
+        "pdfContent" : {
+          "runs" : [
+            "0+8 HelveticaNeue-Bold@16.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=12.0",
+            "8+110 HelveticaNeue@10.0 color=0.333/0.333/0.333/1.000 align=0 indent=0.0/0.0 spacing=4.0",
+            "118+1 color=- image=(40.0, 30.0) bounds=(0.0, 0.0, 40.0, 30.0) align=4 indent=0.0/0.0 spacing=0.0",
+            "119+1 color=- image=(40.0, 30.0) bounds=(0.0, 0.0, 15.0, 11.25) align=4 indent=0.0/0.0 spacing=0.0",
+            "120+30 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "150+1 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "Images\n\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\n\nMessage:\n￼￼[tiny][Remote picture][broken]\n"
+        },
+        "previewContent" : {
+          "runs" : [
+            "0+1 color=- image=(40.0, 30.0) bounds=(0.0, 0.0, 40.0, 30.0) align=4 indent=0.0/0.0 spacing=0.0",
+            "1+1 color=- image=(40.0, 30.0) bounds=(0.0, 0.0, 15.0, 11.25) align=4 indent=0.0/0.0 spacing=0.0",
+            "2+30 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0"
+          ],
+          "text" : "￼￼[tiny][Remote picture][broken]"
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : {
+              "characters" : 10468,
+              "end" : "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"></p>\n\n",
+              "sha256" : "351da84c095913dd993d721a605281f8bacac80a1146e79dee1e1be76d7eef22",
+              "start" : "<p><img src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAeCAIAAADRv8uKAAAOOUlEQVR4AQEuDtHxAMgeHsgeHsgeHsgeHsgeH",
+              "utf16" : 10468
+            }
+          }
+        ]
+      },
+      "preferPlain" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : {
+              "characters" : 10468,
+              "end" : "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"></p>\n\n",
+              "sha256" : "351da84c095913dd993d721a605281f8bacac80a1146e79dee1e1be76d7eef22",
+              "start" : "<p><img src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAeCAIAAADRv8uKAAAOOUlEQVR4AQEuDtHxAMgeHsgeHsgeHsgeHsgeH",
+              "utf16" : 10468
+            }
+          }
+        ]
+      },
+      "senderName" : "Alex Sender",
+      "shortDate" : "2024-01-15",
+      "sourceFile" : "html",
+      "subject" : "Images",
+      "to" : "Robin Reader <robin@example.com>"
+    },
+    {
+      "attachments" : [
+
+      ],
+      "cc" : null,
+      "date" : "2024-01-15T16:00:00Z",
+      "dateString" : "Mon, 15 Jan 2024 10:00:00 -0600",
+      "fileIndex" : 0,
+      "formattedDate" : "2024-01-15 10:00:00",
+      "from" : "Alex Sender <alex@example.com>",
+      "id" : 12,
+      "length" : 350,
+      "offset" : 15635,
+      "preferHTML" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "layout" : {
+          "firstAttemptStalled" : false,
+          "pages" : 1,
+          "stalled" : false,
+          "truncated" : false
+        },
+        "pdfContent" : {
+          "runs" : [
+            "0+11 HelveticaNeue-Bold@16.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=12.0",
+            "11+110 HelveticaNeue@10.0 color=0.333/0.333/0.333/1.000 align=0 indent=0.0/0.0 spacing=4.0",
+            "121+9 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "130+5 HelveticaNeue-Bold@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "135+4 HelveticaNeue-BoldItalic@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "139+30 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "169+1 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "Malformed\n\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\n\nMessage:\nUnclosed bold both\n\nnext line\n5 < 6 and 7 > 3 <3\n"
+        },
+        "previewContent" : {
+          "runs" : [
+            "0+9 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "9+5 HelveticaNeue-Bold@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "14+4 HelveticaNeue-BoldItalic@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "18+30 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0"
+          ],
+          "text" : "Unclosed bold both\n\nnext line\n5 < 6 and 7 > 3 <3"
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : "<p>Unclosed <b>bold <i>both</p><div>next</b> line</div></table></td>5 < 6 and 7 > 3 <3 <a href='https://example.com>broken quote\n\n"
+          }
+        ]
+      },
+      "preferPlain" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : "<p>Unclosed <b>bold <i>both</p><div>next</b> line</div></table></td>5 < 6 and 7 > 3 <3 <a href='https://example.com>broken quote\n\n"
+          }
+        ]
+      },
+      "senderName" : "Alex Sender",
+      "shortDate" : "2024-01-15",
+      "sourceFile" : "html",
+      "subject" : "Malformed",
+      "to" : "Robin Reader <robin@example.com>"
+    },
+    {
+      "attachments" : [
+
+      ],
+      "cc" : null,
+      "date" : "2024-01-15T16:00:00Z",
+      "dateString" : "Mon, 15 Jan 2024 10:00:00 -0600",
+      "fileIndex" : 0,
+      "formattedDate" : "2024-01-15 10:00:00",
+      "from" : "Alex Sender <alex@example.com>",
+      "id" : 13,
+      "length" : 336,
+      "offset" : 15985,
+      "preferHTML" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "layout" : {
+          "firstAttemptStalled" : false,
+          "pages" : 1,
+          "stalled" : false,
+          "truncated" : false
+        },
+        "pdfContent" : {
+          "runs" : [
+            "0+10 HelveticaNeue-Bold@16.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=12.0",
+            "10+110 HelveticaNeue@10.0 color=0.333/0.333/0.333/1.000 align=0 indent=0.0/0.0 spacing=4.0",
+            "120+8 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "128+1 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "Comments\n\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\n\nMessage:\nOne\n\nTwo\n"
+        },
+        "previewContent" : {
+          "runs" : [
+            "0+8 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0"
+          ],
+          "text" : "One\n\nTwo"
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : "<!-- comment --><p>One</p><!--[if mso]><p>Conditional</p><![endif]--><?xml version='1.0'?><p>Two</p><!DOCTYPE html>\n\n"
+          }
+        ]
+      },
+      "preferPlain" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : "<!-- comment --><p>One</p><!--[if mso]><p>Conditional</p><![endif]--><?xml version='1.0'?><p>Two</p><!DOCTYPE html>\n\n"
+          }
+        ]
+      },
+      "senderName" : "Alex Sender",
+      "shortDate" : "2024-01-15",
+      "sourceFile" : "html",
+      "subject" : "Comments",
+      "to" : "Robin Reader <robin@example.com>"
+    },
+    {
+      "attachments" : [
+
+      ],
+      "cc" : null,
+      "date" : "2024-01-15T16:00:00Z",
+      "dateString" : "Mon, 15 Jan 2024 10:00:00 -0600",
+      "fileIndex" : 0,
+      "formattedDate" : "2024-01-15 10:00:00",
+      "from" : "Alex Sender <alex@example.com>",
+      "id" : 14,
+      "length" : 4630,
+      "offset" : 16321,
+      "preferHTML" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "layout" : {
+          "firstAttemptStalled" : false,
+          "pages" : 1,
+          "stalled" : false,
+          "truncated" : false
+        },
+        "pdfContent" : {
+          "runs" : [
+            "0+15 HelveticaNeue-Bold@16.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=12.0",
+            "15+110 HelveticaNeue@10.0 color=0.333/0.333/0.333/1.000 align=0 indent=0.0/0.0 spacing=4.0",
+            "125+4 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "129+1 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "Deeply nested\n\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\n\nMessage:\ndeep\n"
+        },
+        "previewContent" : {
+          "runs" : [
+            "0+4 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0"
+          ],
+          "text" : "deep"
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : "<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div>deep</div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>\n\n"
+          }
+        ]
+      },
+      "preferPlain" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : "<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div>deep</div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>\n\n"
+          }
+        ]
+      },
+      "senderName" : "Alex Sender",
+      "shortDate" : "2024-01-15",
+      "sourceFile" : "html",
+      "subject" : "Deeply nested",
+      "to" : "Robin Reader <robin@example.com>"
+    },
+    {
+      "attachments" : [
+
+      ],
+      "cc" : null,
+      "date" : "2024-01-15T16:00:00Z",
+      "dateString" : "Mon, 15 Jan 2024 10:00:00 -0600",
+      "fileIndex" : 0,
+      "formattedDate" : "2024-01-15 10:00:00",
+      "from" : "Alex Sender <alex@example.com>",
+      "id" : 15,
+      "length" : 280,
+      "offset" : 20951,
+      "preferHTML" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "layout" : {
+          "firstAttemptStalled" : false,
+          "pages" : 1,
+          "stalled" : false,
+          "truncated" : false
+        },
+        "pdfContent" : {
+          "runs" : [
+            "0+8 HelveticaNeue-Bold@16.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=12.0",
+            "8+110 HelveticaNeue@10.0 color=0.333/0.333/0.333/1.000 align=0 indent=0.0/0.0 spacing=4.0",
+            "118+18 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "136+1 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "Breaks\n\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\n\nMessage:\na\nb\n\nc\n\nd\n\ne\n\n \n\nf\n"
+        },
+        "previewContent" : {
+          "runs" : [
+            "0+18 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0"
+          ],
+          "text" : "a\nb\n\nc\n\nd\n\ne\n\n \n\nf"
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : "a<br>b<br><br>c<br><br><br><br>d<p></p><p>e</p><p>&nbsp;</p>f\n\n"
+          }
+        ]
+      },
+      "preferPlain" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : "a<br>b<br><br>c<br><br><br><br>d<p></p><p>e</p><p>&nbsp;</p>f\n\n"
+          }
+        ]
+      },
+      "senderName" : "Alex Sender",
+      "shortDate" : "2024-01-15",
+      "sourceFile" : "html",
+      "subject" : "Breaks",
+      "to" : "Robin Reader <robin@example.com>"
+    },
+    {
+      "attachments" : [
+
+      ],
+      "cc" : null,
+      "date" : "2024-01-15T16:00:00Z",
+      "dateString" : "Mon, 15 Jan 2024 10:00:00 -0600",
+      "fileIndex" : 0,
+      "formattedDate" : "2024-01-15 10:00:00",
+      "from" : "Alex Sender <alex@example.com>",
+      "id" : 16,
+      "length" : 268,
+      "offset" : 21231,
+      "preferHTML" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "layout" : {
+          "firstAttemptStalled" : false,
+          "pages" : 1,
+          "stalled" : false,
+          "truncated" : false
+        },
+        "pdfContent" : {
+          "runs" : [
+            "0+15 HelveticaNeue-Bold@16.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=12.0",
+            "15+110 HelveticaNeue@10.0 color=0.333/0.333/0.333/1.000 align=0 indent=0.0/0.0 spacing=4.0",
+            "125+16 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "141+1 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "Right to left\n\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\n\nMessage:\nשלום مرحبا mixed\n"
+        },
+        "previewContent" : {
+          "runs" : [
+            "0+16 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0"
+          ],
+          "text" : "שלום مرحبا mixed"
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : "<p dir=\"rtl\">שלום مرحبا mixed</p>\n\n"
+          }
+        ]
+      },
+      "preferPlain" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : "<p dir=\"rtl\">שלום مرحبا mixed</p>\n\n"
+          }
+        ]
+      },
+      "senderName" : "Alex Sender",
+      "shortDate" : "2024-01-15",
+      "sourceFile" : "html",
+      "subject" : "Right to left",
+      "to" : "Robin Reader <robin@example.com>"
+    },
+    {
+      "attachments" : [
+
+      ],
+      "cc" : null,
+      "date" : "2024-01-15T16:00:00Z",
+      "dateString" : "Mon, 15 Jan 2024 10:00:00 -0600",
+      "fileIndex" : 0,
+      "formattedDate" : "2024-01-15 10:00:00",
+      "from" : "Alex Sender <alex@example.com>",
+      "id" : 17,
+      "length" : 249,
+      "offset" : 21499,
+      "preferHTML" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "layout" : {
+          "firstAttemptStalled" : false,
+          "pages" : 1,
+          "stalled" : false,
+          "truncated" : false
+        },
+        "pdfContent" : {
+          "runs" : [
+            "0+12 HelveticaNeue-Bold@16.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=12.0",
+            "12+110 HelveticaNeue@10.0 color=0.333/0.333/0.333/1.000 align=0 indent=0.0/0.0 spacing=4.0",
+            "122+13 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "Empty HTML\n\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\n\nMessage:\n(No content)\n"
+        },
+        "previewContent" : {
+          "runs" : [
+            "0+12 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "(No content)"
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : "<html><body></body></html>\n\n"
+          }
+        ]
+      },
+      "preferPlain" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : "<html><body></body></html>\n\n"
+          }
+        ]
+      },
+      "senderName" : "Alex Sender",
+      "shortDate" : "2024-01-15",
+      "sourceFile" : "html",
+      "subject" : "Empty HTML",
+      "to" : "Robin Reader <robin@example.com>"
+    }
+  ],
+  "searches" : {
+    "<b>" : [
+      "1",
+      "12"
+    ],
+    "body" : [
+      "17"
+    ],
+    "CAFE" : [
+
+    ],
+    "needle-attached" : [
+
+    ],
+    "needle-copy" : [
+
+    ],
+    "needle-early" : [
+
+    ],
+    "needle-late" : [
+
+    ],
+    "needle-split" : [
+
+    ],
+    "tail-marker" : [
+
+    ]
+  },
+  "skipped" : 0
+}

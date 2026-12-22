@@ -1,0 +1,205 @@
+{
+  "failures" : [
+
+  ],
+  "files" : {
+    "html.zip.contents/000001_Styles_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Styles\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nHeading one\nTwo\nThree\nFive\nbold italic under strike code both small big x2\nStyled\nWhite text\nFont tag mono bold\nRight\npre formatted\ntext\n────────────────────────────────────────\nafter rule"
+      ],
+      "title" : "Styles"
+    },
+    "html.zip.contents/000002_Links_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+        "page 1 Link https://example.com/path?a=1&b=2 at 75.30,582.14 32.60x12.28",
+        "page 1 Link mailto:a@example.com at 113.46,582.14 18.34x12.28",
+        "page 1 Link https://example.com/with%20space at 167.92,582.14 27.04x12.28",
+        "page 1 Link https://example.com/long at 235.15,582.14 322.85x12.28",
+        "page 1 Link https://example.com/long at 54.00,545.58 504.00x36.56",
+        "page 1 Link https://example.com/long at 54.00,533.30 462.96x12.28"
+      ],
+      "pages" : 1,
+      "text" : [
+        "Links\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nVisit the site, mail, script, space, relative.\na long link that wraps over several lines a long link that wraps over several lines a long link that wraps over\nseveral lines a long link that wraps over several lines a long link that wraps over several lines a long link that\nwraps over several lines a long link that wraps over several lines a long link that wraps over several lines"
+      ],
+      "title" : "Links"
+    },
+    "html.zip.contents/000003_Lists_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Lists\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\n• One\n• Two\n• Nested\n5. Five\n6. Six\n• Orphan\nTerm\nDefinition"
+      ],
+      "title" : "Lists"
+    },
+    "html.zip.contents/000004_Quotes_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Quotes\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nReply\nLevel one\nLevel two\nOn Monday, Alex wrote:"
+      ],
+      "title" : "Quotes"
+    },
+    "html.zip.contents/000005_Data table_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Data table\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nBefore\nName Score\nAnn 10\nBob 7\n8\nTotal\nAfter"
+      ],
+      "title" : "Data table"
+    },
+    "html.zip.contents/000006_Wide table_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Wide table\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nc0\nc1\nc2\nc3\nc4\nc5\nc6\nc7\nc8\nc9\nc10\nc11\nc12\nc13"
+      ],
+      "title" : "Wide table"
+    },
+    "html.zip.contents/000007_Layout table_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Layout table\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nA long cell. A long cell. A long cell. A long cell. A long cell. A long cell. A long cell. A long cell. A long cell. A long\nMessage:\nLeft Right\ncell.\nNext\ninner"
+      ],
+      "title" : "Layout table"
+    },
+    "html.zip.contents/000008_Hidden content_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Hidden content\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nVisible"
+      ],
+      "title" : "Hidden content"
+    },
+    "html.zip.contents/000009_Skipped elements_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Skipped elements\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nKept"
+      ],
+      "title" : "Skipped elements"
+    },
+    "html.zip.contents/000010_Entities_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Entities\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\n& <tag> \"q\" © € — — – &bogus; &amp; AT&T é � softhyphen zerowidth"
+      ],
+      "title" : "Entities"
+    },
+    "html.zip.contents/000011_Images_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Images\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\n[tiny][Remote picture][broken]"
+      ],
+      "title" : "Images"
+    },
+    "html.zip.contents/000012_Malformed_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Malformed\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nUnclosed bold both\nnext line\n5 < 6 and 7 > 3 <3"
+      ],
+      "title" : "Malformed"
+    },
+    "html.zip.contents/000013_Comments_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Comments\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nOne\nTwo"
+      ],
+      "title" : "Comments"
+    },
+    "html.zip.contents/000014_Deeply nested_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Deeply nested\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\ndeep"
+      ],
+      "title" : "Deeply nested"
+    },
+    "html.zip.contents/000015_Breaks_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Breaks\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\na\nb\nc\nd\ne\nf"
+      ],
+      "title" : "Breaks"
+    },
+    "html.zip.contents/000016_Right to left_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Right to left\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nmixed ابحرم\nםולש"
+      ],
+      "title" : "Right to left"
+    },
+    "html.zip.contents/000017_Empty HTML_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Empty HTML\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\n(No content)"
+      ],
+      "title" : "Empty HTML"
+    }
+  },
+  "pageCount" : 17,
+  "pdfCount" : 17,
+  "unsavedArchive" : false,
+  "warnings" : [
+
+  ]
+}

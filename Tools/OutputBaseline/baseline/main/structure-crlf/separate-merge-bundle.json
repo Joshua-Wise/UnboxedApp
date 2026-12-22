@@ -1,0 +1,101 @@
+{
+  "failures" : [
+
+  ],
+  "files" : {
+    "structure-crlf.zip.contents/000001_First_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "First\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nHello.\nFrom here on this is body text.\nFrom the desk of Alex\n>From quoted line"
+      ],
+      "title" : "First"
+    },
+    "structure-crlf.zip.contents/000002_Second_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Second\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nLine one\nLine two with spaces\nAfter blank lines\ntabbed"
+      ],
+      "title" : "Second"
+    },
+    "structure-crlf.zip.contents/000003_Separator without a time_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Separator without a time\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nBody"
+      ],
+      "title" : "Separator without a time"
+    },
+    "structure-crlf.zip.contents/000004_Third_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Third\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nBody has a false separator:"
+      ],
+      "title" : "Third"
+    },
+    "structure-crlf.zip.contents/000005_(No Subject)_untitled_untitled.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "(No Subject)\nMessage:\nstill going"
+      ],
+      "title" : "(No Subject)"
+    },
+    "structure-crlf.zip.contents/000006_Empty body_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Empty body\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\n(No content)"
+      ],
+      "title" : "Empty body"
+    },
+    "structure-crlf.zip.contents/000007_No blank line after headers_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "No blank line after headers\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nThis line is not a header\nRest of body"
+      ],
+      "title" : "No blank line after headers"
+    },
+    "structure-crlf.zip.contents/000008_Last_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Last\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nThe end"
+      ],
+      "title" : "Last"
+    }
+  },
+  "pageCount" : 8,
+  "pdfCount" : 8,
+  "unsavedArchive" : false,
+  "warnings" : [
+
+  ]
+}

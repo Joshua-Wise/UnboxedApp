@@ -1,0 +1,49 @@
+{
+  "failures" : [
+
+  ],
+  "files" : {
+    "multipart-crlf.attachments.zip.contents/email_2_attachment-1.ics" : {
+      "bytes" : 30,
+      "sha256" : "64cffa57ab77ea1be4adaa108a0789ffd2c186e096910c9c0013a0d9b35780ee"
+    },
+    "multipart-crlf.attachments.zip.contents/email_5_notes.txt" : {
+      "bytes" : 5,
+      "sha256" : "8a7525b1492fb84833f5c4a69b30f4bfbb134f9b666b61a2c1872d63d234c085"
+    },
+    "multipart-crlf.attachments.zip.contents/email_12_a.png" : {
+      "bytes" : 3698,
+      "sha256" : "2fce94a21f54da8098f7f6cc9f238da179de4efc58bbfae6ff0e0c8f3fa061b0"
+    },
+    "multipart-crlf.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 14,
+      "text" : [
+        "Email 1: Alternative\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nPlain version",
+        "Email 2: Alternative with invite\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nAttachments: attachment-1.ics\nMessage:\nPlain version",
+        "Email 3: Alternative plain only\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nPlain version",
+        "Email 4: Related\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nInline and missing [missing picture]",
+        "Email 5: Mixed, alternative, related\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nAttachments: notes.txt\nMessage:\nPlain version",
+        "Email 6: Several bodies\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nPlain version\nHTML version\nFooter text",
+        "Email 7: Missing closing boundary\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nPlain version\nRuns to the end",
+        "Email 8: Boundary parameter missing\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\n--x\nraw parts\n--x--",
+        "Email 9: Similar boundaries\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nPlain version\nInner text",
+        "Email 10: Too deep\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nContent-Type: multipart/mixed; boundary=\"level19\"\n--level19\nContent-Type: multipart/mixed; boundary=\"level18\"\n--level18\nContent-Type: multipart/mixed; boundary=\"level17\"\n--level17\nContent-Type: multipart/mixed; boundary=\"level16\"\n--level16\nContent-Type: multipart/mixed; boundary=\"level15\"\n--level15\nContent-Type: multipart/mixed; boundary=\"level14\"\n--level14\nContent-Type: multipart/mixed; boundary=\"level13\"\n--level13\nContent-Type: multipart/mixed; boundary=\"level12\"\n--level12\nContent-Type: multipart/mixed; boundary=\"level11\"\n--level11\nContent-Type: multipart/mixed; boundary=\"level10\"\n--level10\nContent-Type: multipart/mixed; boundary=\"level09\"\n--level09\nContent-Type: multipart/mixed; boundary=\"level08\"\n--level08\nContent-Type: multipart/mixed; boundary=\"level07\"\nPage 1 of 3",
+        "--level07\nContent-Type: multipart/mixed; boundary=\"level06\"\n--level06\nContent-Type: multipart/mixed; boundary=\"level05\"\n--level05\nContent-Type: multipart/mixed; boundary=\"level04\"\n--level04\nContent-Type: multipart/mixed; boundary=\"level03\"\n--level03\nContent-Type: multipart/mixed; boundary=\"level02\"\n--level02\nContent-Type: multipart/mixed; boundary=\"level01\"\n--level01\nContent-Type: multipart/mixed; boundary=\"level00\"\n--level00\nContent-Type: text/plain; charset=utf-8\nAt the bottom\n--level00--\n--level01--\n--level02--\n--level03--\n--level04--\n--level05--\n--level06--\n--level07--\n--level08--\n--level09--\n--level10--\n--level11--\nPage 2 of 3",
+        "--level12--\n--level13--\n--level14--\n--level15--\n--level16--\n--level17--\n--level18--\n--level19--\nPage 3 of 3",
+        "Email 11: Nested twenty levels\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\n--level04\nContent-Type: multipart/mixed; boundary=\"level03\"\n--level03\nContent-Type: multipart/mixed; boundary=\"level02\"\n--level02\nContent-Type: multipart/mixed; boundary=\"level01\"\n--level01\nContent-Type: multipart/mixed; boundary=\"level00\"\n--level00\nContent-Type: text/plain; charset=utf-8\nAt the bottom\n--level00--\n--level01--\n--level02--\n--level03--\n--level04--",
+        "Email 12: Image as attachment referenced by cid\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nAttachments: a.png\nMessage:\nSee"
+      ],
+      "title" : "multipart-crlf"
+    }
+  },
+  "pageCount" : 14,
+  "pdfCount" : 1,
+  "unsavedArchive" : false,
+  "warnings" : [
+
+  ]
+}

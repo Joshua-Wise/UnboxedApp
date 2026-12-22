@@ -1,0 +1,147 @@
+{
+  "failures" : [
+
+  ],
+  "files" : {
+    "multipart.zip.contents/000001_Alternative_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Alternative\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nHTML version"
+      ],
+      "title" : "Alternative"
+    },
+    "multipart.zip.contents/000002_Alternative with invite_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Alternative with invite\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nAttachments: attachment-1.ics\nMessage:\nHTML version\n──────────────────────────────────────────────────\nATTACHMENTS\n[attachment-1.ics]\nBEGIN:VCALENDAR\nEND:VCALENDAR"
+      ],
+      "title" : "Alternative with invite"
+    },
+    "multipart.zip.contents/000003_Alternative plain only_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Alternative plain only\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nPlain version"
+      ],
+      "title" : "Alternative plain only"
+    },
+    "multipart.zip.contents/000004_Related_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Related\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nInline and missing [missing picture]"
+      ],
+      "title" : "Related"
+    },
+    "multipart.zip.contents/000005_Mixed, alternative, related_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Mixed, alternative, related\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nAttachments: notes.txt\nMessage:\nLogo: done\n──────────────────────────────────────────────────\nATTACHMENTS\n[notes.txt]\nNotes"
+      ],
+      "title" : "Mixed, alternative, related"
+    },
+    "multipart.zip.contents/000006_Several bodies_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Several bodies\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nPlain version\nHTML version\nFooter text"
+      ],
+      "title" : "Several bodies"
+    },
+    "multipart.zip.contents/000007_Missing closing boundary_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Missing closing boundary\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nPlain version\nRuns to the end"
+      ],
+      "title" : "Missing closing boundary"
+    },
+    "multipart.zip.contents/000008_Boundary parameter missing_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Boundary parameter missing\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\n--x\nraw parts\n--x--"
+      ],
+      "title" : "Boundary parameter missing"
+    },
+    "multipart.zip.contents/000009_Similar boundaries_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Similar boundaries\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nPlain version\nInner text"
+      ],
+      "title" : "Similar boundaries"
+    },
+    "multipart.zip.contents/000010_Too deep_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 3,
+      "text" : [
+        "Too deep\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nContent-Type: multipart/mixed; boundary=\"level19\"\n--level19\nContent-Type: multipart/mixed; boundary=\"level18\"\n--level18\nContent-Type: multipart/mixed; boundary=\"level17\"\n--level17\nContent-Type: multipart/mixed; boundary=\"level16\"\n--level16\nContent-Type: multipart/mixed; boundary=\"level15\"\n--level15\nContent-Type: multipart/mixed; boundary=\"level14\"\n--level14\nContent-Type: multipart/mixed; boundary=\"level13\"\n--level13\nContent-Type: multipart/mixed; boundary=\"level12\"\n--level12\nContent-Type: multipart/mixed; boundary=\"level11\"\n--level11\nContent-Type: multipart/mixed; boundary=\"level10\"\n--level10\nContent-Type: multipart/mixed; boundary=\"level09\"\n--level09\nContent-Type: multipart/mixed; boundary=\"level08\"\n--level08\nContent-Type: multipart/mixed; boundary=\"level07\"\nPage 1 of 3",
+        "--level07\nContent-Type: multipart/mixed; boundary=\"level06\"\n--level06\nContent-Type: multipart/mixed; boundary=\"level05\"\n--level05\nContent-Type: multipart/mixed; boundary=\"level04\"\n--level04\nContent-Type: multipart/mixed; boundary=\"level03\"\n--level03\nContent-Type: multipart/mixed; boundary=\"level02\"\n--level02\nContent-Type: multipart/mixed; boundary=\"level01\"\n--level01\nContent-Type: multipart/mixed; boundary=\"level00\"\n--level00\nContent-Type: text/plain; charset=utf-8\nAt the bottom\n--level00--\n--level01--\n--level02--\n--level03--\n--level04--\n--level05--\n--level06--\n--level07--\n--level08--\n--level09--\n--level10--\n--level11--\nPage 2 of 3",
+        "--level12--\n--level13--\n--level14--\n--level15--\n--level16--\n--level17--\n--level18--\n--level19--\nPage 3 of 3"
+      ],
+      "title" : "Too deep"
+    },
+    "multipart.zip.contents/000011_Nested twenty levels_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Nested twenty levels\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\n--level04\nContent-Type: multipart/mixed; boundary=\"level03\"\n--level03\nContent-Type: multipart/mixed; boundary=\"level02\"\n--level02\nContent-Type: multipart/mixed; boundary=\"level01\"\n--level01\nContent-Type: multipart/mixed; boundary=\"level00\"\n--level00\nContent-Type: text/plain; charset=utf-8\nAt the bottom\n--level00--\n--level01--\n--level02--\n--level03--\n--level04--"
+      ],
+      "title" : "Nested twenty levels"
+    },
+    "multipart.zip.contents/000012_Image as attachment referenced by cid_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Image as attachment referenced by cid\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nAttachments: a.png\nMessage:\nSee\n──────────────────────────────────────────────────\nATTACHMENTS\n[a.png]"
+      ],
+      "title" : "Image as attachment referenced by cid"
+    }
+  },
+  "pageCount" : 14,
+  "pdfCount" : 12,
+  "unsavedArchive" : false,
+  "warnings" : [
+
+  ]
+}
