@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import MailboxKit
 
 struct SettingsView: View {
     @ObservedObject var settings: AppSettings

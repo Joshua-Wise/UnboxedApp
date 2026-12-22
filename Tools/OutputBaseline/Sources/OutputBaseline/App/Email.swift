@@ -1,1 +1,0 @@
-../../../../../Unboxed/Models/Email.swift

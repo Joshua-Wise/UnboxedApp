@@ -7,6 +7,7 @@
 
 import Foundation
 import Combine
+import MailboxKit
 
 class AppSettings: ObservableObject {
     @Published var separatePDFs: Bool {

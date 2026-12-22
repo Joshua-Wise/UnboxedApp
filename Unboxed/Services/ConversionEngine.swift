@@ -10,6 +10,7 @@
 //
 
 import AppKit
+import MailboxKit
 
 nonisolated struct ConversionOutcome: Sendable {
     var pdfCount = 0

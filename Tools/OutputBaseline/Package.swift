@@ -6,9 +6,16 @@ import PackageDescription
 let package = Package(
     name: "OutputBaseline",
     platforms: [.macOS(.v13)],
+    dependencies: [
+        .package(path: "../../../MailboxKit")
+    ],
     targets: [
         .executableTarget(
             name: "OutputBaseline",
+            dependencies: [
+                .product(name: "MailboxKit", package: "MailboxKit"),
+                .product(name: "MailboxKitAppKit", package: "MailboxKit")
+            ],
             swiftSettings: [
                 .swiftLanguageMode(.v5),
                 .defaultIsolation(MainActor.self),
