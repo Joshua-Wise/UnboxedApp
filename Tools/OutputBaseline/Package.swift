@@ -7,7 +7,7 @@ let package = Package(
     name: "OutputBaseline",
     platforms: [.macOS(.v13)],
     dependencies: [
-        .package(path: "../../../MailboxKit")
+        .package(url: "https://github.com/Joshua-Wise/MailboxKit.git", exact: "0.1.0")
     ],
     targets: [
         .executableTarget(

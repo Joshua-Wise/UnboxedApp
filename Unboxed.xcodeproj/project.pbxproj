@@ -187,7 +187,7 @@
 			mainGroup = 155472892EB7021500D32A73;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				A1B0C0012F00000100D32A73 /* XCLocalSwiftPackageReference "../MailboxKit" */,
+				A1B0C0012F00000100D32A73 /* XCRemoteSwiftPackageReference "MailboxKit" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 155472932EB7021500D32A73 /* Products */;
@@ -578,20 +578,26 @@
 		};
 /* End XCConfigurationList section */
 
-/* Begin XCLocalSwiftPackageReference section */
-		A1B0C0012F00000100D32A73 /* XCLocalSwiftPackageReference "../MailboxKit" */ = {
-			isa = XCLocalSwiftPackageReference;
-			relativePath = ../MailboxKit;
+/* Begin XCRemoteSwiftPackageReference section */
+		A1B0C0012F00000100D32A73 /* XCRemoteSwiftPackageReference "MailboxKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Joshua-Wise/MailboxKit.git";
+			requirement = {
+				kind = exactVersion;
+				version = 0.1.0;
+			};
 		};
-/* End XCLocalSwiftPackageReference section */
+/* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
 		A1B0C0022F00000100D32A73 /* MailboxKit */ = {
 			isa = XCSwiftPackageProductDependency;
+			package = A1B0C0012F00000100D32A73 /* XCRemoteSwiftPackageReference "MailboxKit" */;
 			productName = MailboxKit;
 		};
 		A1B0C0032F00000100D32A73 /* MailboxKitAppKit */ = {
 			isa = XCSwiftPackageProductDependency;
+			package = A1B0C0012F00000100D32A73 /* XCRemoteSwiftPackageReference "MailboxKit" */;
 			productName = MailboxKitAppKit;
 		};
 /* End XCSwiftPackageProductDependency section */
