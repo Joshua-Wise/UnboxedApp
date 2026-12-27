@@ -1,0 +1,36 @@
+{
+  "failures" : [
+
+  ],
+  "files" : {
+    "attachments.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 13,
+      "text" : [
+        "Email 1: Text files\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nAttachments: notes.txt, data.csv, page.html\nMessage:\nSee attached.",
+        "Email 2: Images\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nAttachments: small.png, large.png\nMessage:\nSee attached.",
+        "Email 3: Corrupt image\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nAttachments: broken.png, after.txt\nMessage:\nSee attached.",
+        "Email 4: Other files\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nAttachments: report.pdf, book.xlsx, invite.ics\nMessage:\nSee attached.",
+        "Email 5: Forwarded message\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nAttachments: attachment-1.eml\nMessage:\nSee attached.",
+        "Email 6: Same names\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nAttachments: same.bin, same.bin, same.bin\nMessage:\nSee attached.",
+        "Email 7: Unnamed\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nAttachments: attachment-1.pdf, attachment-2.jpg, attachment-3.txt, attachment-4.bin\nMessage:\nSee attached.",
+        "Email 8: Unsafe names\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nAttachments: ../../escape.bin, /etc/abs.bin, ..,\nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn\nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn\nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn\nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.bin\nMessage:\nSee attached.",
+        "Email 9: Encoded names\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nAttachments: résumé.bin, long nameé.bin, déjà.bin\nMessage:\nSee attached.",
+        "Email 10: Only an attachment\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nAttachments: alone.bin\nMessage:\n(No content)",
+        "Email 11: Inline text with a name\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nAttachments: named.txt\nMessage:\nShown in the body",
+        "Email 12: Text over the merge limit\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nAttachments: long.txt\nMessage:\nSee attached.",
+        "Email 13: Text at the merge limit\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nAttachments: exact.txt\nMessage:\nSee attached."
+      ],
+      "title" : "attachments"
+    }
+  },
+  "pageCount" : 13,
+  "pdfCount" : 1,
+  "unsavedArchive" : false,
+  "warnings" : [
+
+  ]
+}

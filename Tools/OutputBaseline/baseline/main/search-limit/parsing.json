@@ -1,0 +1,441 @@
+{
+  "emails" : 5,
+  "messages" : [
+    {
+      "attachments" : [
+
+      ],
+      "cc" : null,
+      "date" : "2024-01-15T16:00:00Z",
+      "dateString" : "Mon, 15 Jan 2024 10:00:00 -0600",
+      "fileIndex" : 0,
+      "formattedDate" : "2024-01-15 10:00:00",
+      "from" : "Alex Sender <alex@example.com>",
+      "id" : 1,
+      "length" : 1106837,
+      "offset" : 0,
+      "preferHTML" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "layout" : {
+          "firstAttemptStalled" : false,
+          "pages" : 40,
+          "stalled" : false,
+          "truncated" : false
+        },
+        "pdfContent" : {
+          "runs" : [
+            "0+14 HelveticaNeue-Bold@16.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=12.0",
+            "14+110 HelveticaNeue@10.0 color=0.333/0.333/0.333/1.000 align=0 indent=0.0/0.0 spacing=4.0",
+            "124+66012 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "66136+1 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : {
+            "characters" : 66137,
+            "end" : " dog, line 0001096.\n\nThe quick brown fox jumps over the lazy dog, line 0001097.\n\nThe quick brown fox jumps over the lazy dog, line 0001098.\n\nThe quick brown fox jumps over the lazy dog, line 0001099.\n",
+            "sha256" : "e51126aff2b81b87fa7a09781f2b3d00aa12b7efd2be4d0250bdc563228b2134",
+            "start" : "Marker early\n\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\n\nMessa",
+            "utf16" : 66137
+          }
+        },
+        "previewContent" : {
+          "runs" : [
+            "0+18024 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0"
+          ],
+          "text" : {
+            "characters" : 18024,
+            "end" : "0000296.\n\nThe quick brown fox jumps over the lazy dog, line 0000297.\n\nThe quick brown fox jumps over the lazy dog, line 0000298.\n\n[Content truncated: showing the first 0 million of 1106614 characters]",
+            "sha256" : "b094e5d4b707f50c44316dd89c89d63d7b04af1370326f85248b735fd5a7178a",
+            "start" : "needle-early\n\nThe quick brown fox jumps over the lazy dog, line 0000000.\n\nThe quick brown fox jumps over the lazy dog, l",
+            "utf16" : 18024
+          }
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : {
+              "characters" : 1106614,
+              "end" : "                                                                                                                                                                                                     \n\n\n",
+              "sha256" : "c0d6319280e54e0ae6bef096456bae235d56258260e5aa1165e1cfd8304ee394",
+              "start" : "needle-early<p>The quick brown fox jumps over the lazy dog, line 0000000.</p>                                           ",
+              "utf16" : 1106614
+            }
+          }
+        ]
+      },
+      "preferPlain" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : {
+              "characters" : 1106614,
+              "end" : "                                                                                                                                                                                                     \n\n\n",
+              "sha256" : "c0d6319280e54e0ae6bef096456bae235d56258260e5aa1165e1cfd8304ee394",
+              "start" : "needle-early<p>The quick brown fox jumps over the lazy dog, line 0000000.</p>                                           ",
+              "utf16" : 1106614
+            }
+          }
+        ]
+      },
+      "senderName" : "Alex Sender",
+      "shortDate" : "2024-01-15",
+      "sourceFile" : "search-limit",
+      "subject" : "Marker early",
+      "to" : "Robin Reader <robin@example.com>"
+    },
+    {
+      "attachments" : [
+
+      ],
+      "cc" : null,
+      "date" : "2024-01-15T16:00:00Z",
+      "dateString" : "Mon, 15 Jan 2024 10:00:00 -0600",
+      "fileIndex" : 0,
+      "formattedDate" : "2024-01-15 10:00:00",
+      "from" : "Alex Sender <alex@example.com>",
+      "id" : 2,
+      "length" : 1106835,
+      "offset" : 1106837,
+      "preferHTML" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "layout" : {
+          "firstAttemptStalled" : false,
+          "pages" : 40,
+          "stalled" : false,
+          "truncated" : false
+        },
+        "pdfContent" : {
+          "runs" : [
+            "0+13 HelveticaNeue-Bold@16.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=12.0",
+            "13+110 HelveticaNeue@10.0 color=0.333/0.333/0.333/1.000 align=0 indent=0.0/0.0 spacing=4.0",
+            "123+66011 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "66134+1 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : {
+            "characters" : 66135,
+            "end" : "01096.\n\nThe quick brown fox jumps over the lazy dog, line 0001097.\n\nThe quick brown fox jumps over the lazy dog, line 0001098.\n\nThe quick brown fox jumps over the lazy dog, line 0001099.\n\nneedle-late\n",
+            "sha256" : "1c336b49baed2cc53572d686c2f44d8b5a87e69a9dea6eab5d88a0735c974206",
+            "start" : "Marker late\n\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\n\nMessag",
+            "utf16" : 66135
+          }
+        },
+        "previewContent" : {
+          "runs" : [
+            "0+18010 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0"
+          ],
+          "text" : {
+            "characters" : 18010,
+            "end" : "0000296.\n\nThe quick brown fox jumps over the lazy dog, line 0000297.\n\nThe quick brown fox jumps over the lazy dog, line 0000298.\n\n[Content truncated: showing the first 0 million of 1106613 characters]",
+            "sha256" : "1c4556a6ff9d4ce2cff3bbd4182d5191288d7e728624e56e666df923d16e0529",
+            "start" : "The quick brown fox jumps over the lazy dog, line 0000000.\n\nThe quick brown fox jumps over the lazy dog, line 0000001.\n\n",
+            "utf16" : 18010
+          }
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : {
+              "characters" : 1106613,
+              "end" : "                                                                                                                                                                                          \nneedle-late\n\n",
+              "sha256" : "451f758c623599813e38662672a38d11749cdcdb87f69071b14bfda5c5650a5c",
+              "start" : "<p>The quick brown fox jumps over the lazy dog, line 0000000.</p>                                                       ",
+              "utf16" : 1106613
+            }
+          }
+        ]
+      },
+      "preferPlain" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : {
+              "characters" : 1106613,
+              "end" : "                                                                                                                                                                                          \nneedle-late\n\n",
+              "sha256" : "451f758c623599813e38662672a38d11749cdcdb87f69071b14bfda5c5650a5c",
+              "start" : "<p>The quick brown fox jumps over the lazy dog, line 0000000.</p>                                                       ",
+              "utf16" : 1106613
+            }
+          }
+        ]
+      },
+      "senderName" : "Alex Sender",
+      "shortDate" : "2024-01-15",
+      "sourceFile" : "search-limit",
+      "subject" : "Marker late",
+      "to" : "Robin Reader <robin@example.com>"
+    },
+    {
+      "attachments" : [
+        "n.txt"
+      ],
+      "cc" : null,
+      "date" : "2024-01-15T16:00:00Z",
+      "dateString" : "Mon, 15 Jan 2024 10:00:00 -0600",
+      "fileIndex" : 0,
+      "formattedDate" : "2024-01-15 10:00:00",
+      "from" : "Alex Sender <alex@example.com>",
+      "id" : 3,
+      "length" : 469,
+      "offset" : 2213672,
+      "preferHTML" : {
+        "attachments" : [
+          {
+            "bytes" : 15,
+            "charset" : null,
+            "merges" : true,
+            "name" : "n.txt",
+            "sha256" : "5dac4b187d92c112208f5f79066191bb6a5f329410e54188488e15d93da590c0",
+            "type" : "text/plain"
+          }
+        ],
+        "inlineImages" : {
+
+        },
+        "layout" : {
+          "firstAttemptStalled" : false,
+          "pages" : 1,
+          "stalled" : false,
+          "truncated" : false
+        },
+        "pdfContent" : {
+          "runs" : [
+            "0+22 HelveticaNeue-Bold@16.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=12.0",
+            "22+129 HelveticaNeue@10.0 color=0.333/0.333/0.333/1.000 align=0 indent=0.0/0.0 spacing=4.0",
+            "151+14 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0",
+            "165+52 HelveticaNeue@10.0 color=0.333/0.333/0.333/1.000 align=0 indent=0.0/0.0 spacing=4.0",
+            "217+13 HelveticaNeue-Bold@16.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=12.0",
+            "230+9 HelveticaNeue@10.0 color=0.333/0.333/0.333/1.000 align=0 indent=0.0/0.0 spacing=4.0",
+            "239+17 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "Marker in attachment\n\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nAttachments: n.txt\n\nMessage:\nSee attached.\n\n──────────────────────────────────────────────────\nATTACHMENTS\n\n\n[n.txt]\nneedle-attached\n\n"
+        },
+        "previewContent" : {
+          "runs" : [
+            "0+13 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "See attached."
+        },
+        "segments" : [
+          {
+            "html" : false,
+            "text" : "See attached."
+          }
+        ]
+      },
+      "preferPlain" : {
+        "attachments" : [
+          {
+            "bytes" : 15,
+            "charset" : null,
+            "merges" : true,
+            "name" : "n.txt",
+            "sha256" : "5dac4b187d92c112208f5f79066191bb6a5f329410e54188488e15d93da590c0",
+            "type" : "text/plain"
+          }
+        ],
+        "inlineImages" : {
+
+        },
+        "segments" : [
+          {
+            "html" : false,
+            "text" : "See attached."
+          }
+        ]
+      },
+      "senderName" : "Alex Sender",
+      "shortDate" : "2024-01-15",
+      "sourceFile" : "search-limit",
+      "subject" : "Marker in attachment",
+      "to" : "Robin Reader <robin@example.com>"
+    },
+    {
+      "attachments" : [
+
+      ],
+      "cc" : null,
+      "date" : "2024-01-15T16:00:00Z",
+      "dateString" : "Mon, 15 Jan 2024 10:00:00 -0600",
+      "fileIndex" : 0,
+      "formattedDate" : "2024-01-15 10:00:00",
+      "from" : "Alex Sender <alex@example.com>",
+      "id" : 4,
+      "length" : 259,
+      "offset" : 2214141,
+      "preferHTML" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "layout" : {
+          "firstAttemptStalled" : false,
+          "pages" : 1,
+          "stalled" : false,
+          "truncated" : false
+        },
+        "pdfContent" : {
+          "runs" : [
+            "0+22 HelveticaNeue-Bold@16.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=12.0",
+            "22+110 HelveticaNeue@10.0 color=0.333/0.333/0.333/1.000 align=0 indent=0.0/0.0 spacing=4.0",
+            "132+7 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "139+5 HelveticaNeue-Bold@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "144+1 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "Marker split by tags\n\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\n\nMessage:\nneedle-split\n"
+        },
+        "previewContent" : {
+          "runs" : [
+            "0+7 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "7+5 HelveticaNeue-Bold@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0"
+          ],
+          "text" : "needle-split"
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : "<p>needle-<b>split</b></p>\n\n"
+          }
+        ]
+      },
+      "preferPlain" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : "<p>needle-<b>split</b></p>\n\n"
+          }
+        ]
+      },
+      "senderName" : "Alex Sender",
+      "shortDate" : "2024-01-15",
+      "sourceFile" : "search-limit",
+      "subject" : "Marker split by tags",
+      "to" : "Robin Reader <robin@example.com>"
+    },
+    {
+      "attachments" : [
+
+      ],
+      "cc" : "needle-copy@example.com",
+      "date" : "2024-01-15T16:00:00Z",
+      "dateString" : "Mon, 15 Jan 2024 10:00:00 -0600",
+      "fileIndex" : 0,
+      "formattedDate" : "2024-01-15 10:00:00",
+      "from" : "Alex Sender <alex@example.com>",
+      "id" : 5,
+      "length" : 262,
+      "offset" : 2214400,
+      "preferHTML" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "layout" : {
+          "firstAttemptStalled" : false,
+          "pages" : 1,
+          "stalled" : false,
+          "truncated" : false
+        },
+        "pdfContent" : {
+          "runs" : [
+            "0+21 HelveticaNeue-Bold@16.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=12.0",
+            "21+138 HelveticaNeue@10.0 color=0.333/0.333/0.333/1.000 align=0 indent=0.0/0.0 spacing=4.0",
+            "159+2 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "Marker in copy line\n\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nCc: needle-copy@example.com\nDate: 2024-01-15 10:00:00\n\nMessage:\nx\n"
+        },
+        "previewContent" : {
+          "runs" : [
+            "0+1 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "x"
+        },
+        "segments" : [
+          {
+            "html" : false,
+            "text" : "x\n\n"
+          }
+        ]
+      },
+      "preferPlain" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "segments" : [
+          {
+            "html" : false,
+            "text" : "x\n\n"
+          }
+        ]
+      },
+      "senderName" : "Alex Sender",
+      "shortDate" : "2024-01-15",
+      "sourceFile" : "search-limit",
+      "subject" : "Marker in copy line",
+      "to" : "Robin Reader <robin@example.com>"
+    }
+  ],
+  "searches" : {
+    "<b>" : [
+      "4"
+    ],
+    "body" : [
+
+    ],
+    "CAFE" : [
+
+    ],
+    "needle-attached" : [
+
+    ],
+    "needle-copy" : [
+
+    ],
+    "needle-early" : [
+      "1"
+    ],
+    "needle-late" : [
+
+    ],
+    "needle-split" : [
+
+    ],
+    "tail-marker" : [
+
+    ]
+  },
+  "skipped" : 0
+}

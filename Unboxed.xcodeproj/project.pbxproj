@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		A1B0C0042F00000100D32A73 /* MailboxKit in Frameworks */ = {isa = PBXBuildFile; productRef = A1B0C0022F00000100D32A73 /* MailboxKit */; };
+		A1B0C0052F00000100D32A73 /* MailboxKitAppKit in Frameworks */ = {isa = PBXBuildFile; productRef = A1B0C0032F00000100D32A73 /* MailboxKitAppKit */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		155472A02EB7021600D32A73 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -42,6 +47,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A1B0C0042F00000100D32A73 /* MailboxKit in Frameworks */,
+				A1B0C0052F00000100D32A73 /* MailboxKitAppKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -100,6 +107,8 @@
 			);
 			name = Unboxed;
 			packageProductDependencies = (
+				A1B0C0022F00000100D32A73 /* MailboxKit */,
+				A1B0C0032F00000100D32A73 /* MailboxKitAppKit */,
 			);
 			productName = Unboxed;
 			productReference = 155472922EB7021500D32A73 /* Unboxed.app */;
@@ -177,6 +186,9 @@
 			);
 			mainGroup = 155472892EB7021500D32A73;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A1B0C0012F00000100D32A73 /* XCRemoteSwiftPackageReference "MailboxKit" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 155472932EB7021500D32A73 /* Products */;
 			projectDirPath = "";
@@ -565,6 +577,30 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		A1B0C0012F00000100D32A73 /* XCRemoteSwiftPackageReference "MailboxKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Joshua-Wise/MailboxKit.git";
+			requirement = {
+				kind = exactVersion;
+				version = 0.1.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A1B0C0022F00000100D32A73 /* MailboxKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A1B0C0012F00000100D32A73 /* XCRemoteSwiftPackageReference "MailboxKit" */;
+			productName = MailboxKit;
+		};
+		A1B0C0032F00000100D32A73 /* MailboxKitAppKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A1B0C0012F00000100D32A73 /* XCRemoteSwiftPackageReference "MailboxKit" */;
+			productName = MailboxKitAppKit;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 1554728A2EB7021500D32A73 /* Project object */;
 }

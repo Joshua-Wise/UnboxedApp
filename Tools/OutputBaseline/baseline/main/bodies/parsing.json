@@ -1,0 +1,1048 @@
+{
+  "emails" : 15,
+  "messages" : [
+    {
+      "attachments" : [
+
+      ],
+      "cc" : null,
+      "date" : "2024-01-15T16:00:00Z",
+      "dateString" : "Mon, 15 Jan 2024 10:00:00 -0600",
+      "fileIndex" : 0,
+      "formattedDate" : "2024-01-15 10:00:00",
+      "from" : "Alex Sender <alex@example.com>",
+      "id" : 1,
+      "length" : 356,
+      "offset" : 0,
+      "preferHTML" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "layout" : {
+          "firstAttemptStalled" : false,
+          "pages" : 1,
+          "stalled" : false,
+          "truncated" : false
+        },
+        "pdfContent" : {
+          "runs" : [
+            "0+18 HelveticaNeue-Bold@16.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=12.0",
+            "18+110 HelveticaNeue@10.0 color=0.333/0.333/0.333/1.000 align=0 indent=0.0/0.0 spacing=4.0",
+            "128+68 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "Quoted printable\n\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\n\nMessage:\nCafé is a long line that is soft wrapped = and  trailing end=ZZ bad\n"
+        },
+        "previewContent" : {
+          "runs" : [
+            "0+67 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "Café is a long line that is soft wrapped = and  trailing end=ZZ bad"
+        },
+        "segments" : [
+          {
+            "html" : false,
+            "text" : "Café is a long line that is soft wrapped = and  trailing end=ZZ bad\n"
+          }
+        ]
+      },
+      "preferPlain" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "segments" : [
+          {
+            "html" : false,
+            "text" : "Café is a long line that is soft wrapped = and  trailing end=ZZ bad\n"
+          }
+        ]
+      },
+      "senderName" : "Alex Sender",
+      "shortDate" : "2024-01-15",
+      "sourceFile" : "bodies",
+      "subject" : "Quoted printable",
+      "to" : "Robin Reader <robin@example.com>"
+    },
+    {
+      "attachments" : [
+
+      ],
+      "cc" : null,
+      "date" : "2024-01-15T16:00:00Z",
+      "dateString" : "Mon, 15 Jan 2024 10:00:00 -0600",
+      "fileIndex" : 0,
+      "formattedDate" : "2024-01-15 10:00:00",
+      "from" : "Alex Sender <alex@example.com>",
+      "id" : 2,
+      "length" : 303,
+      "offset" : 356,
+      "preferHTML" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "layout" : {
+          "firstAttemptStalled" : false,
+          "pages" : 1,
+          "stalled" : false,
+          "truncated" : false
+        },
+        "pdfContent" : {
+          "runs" : [
+            "0+8 HelveticaNeue-Bold@16.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=12.0",
+            "8+110 HelveticaNeue@10.0 color=0.333/0.333/0.333/1.000 align=0 indent=0.0/0.0 spacing=4.0",
+            "118+31 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "Base64\n\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\n\nMessage:\nEncoded body éè 日本\nsecond line\n"
+        },
+        "previewContent" : {
+          "runs" : [
+            "0+30 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "Encoded body éè 日本\nsecond line"
+        },
+        "segments" : [
+          {
+            "html" : false,
+            "text" : "Encoded body éè 日本\nsecond line"
+          }
+        ]
+      },
+      "preferPlain" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "segments" : [
+          {
+            "html" : false,
+            "text" : "Encoded body éè 日本\nsecond line"
+          }
+        ]
+      },
+      "senderName" : "Alex Sender",
+      "shortDate" : "2024-01-15",
+      "sourceFile" : "bodies",
+      "subject" : "Base64",
+      "to" : "Robin Reader <robin@example.com>"
+    },
+    {
+      "attachments" : [
+
+      ],
+      "cc" : null,
+      "date" : "2024-01-15T16:00:00Z",
+      "dateString" : "Mon, 15 Jan 2024 10:00:00 -0600",
+      "fileIndex" : 0,
+      "formattedDate" : "2024-01-15 10:00:00",
+      "from" : "Alex Sender <alex@example.com>",
+      "id" : 3,
+      "length" : 313,
+      "offset" : 659,
+      "preferHTML" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "layout" : {
+          "firstAttemptStalled" : false,
+          "pages" : 1,
+          "stalled" : false,
+          "truncated" : false
+        },
+        "pdfContent" : {
+          "runs" : [
+            "0+16 HelveticaNeue-Bold@16.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=12.0",
+            "16+110 HelveticaNeue@10.0 color=0.333/0.333/0.333/1.000 align=0 indent=0.0/0.0 spacing=4.0",
+            "126+36 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "Damaged base64\n\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\n\nMessage:\nHello world, this is truncated data\n"
+        },
+        "previewContent" : {
+          "runs" : [
+            "0+35 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "Hello world, this is truncated data"
+        },
+        "segments" : [
+          {
+            "html" : false,
+            "text" : "Hello world, this is truncated data"
+          }
+        ]
+      },
+      "preferPlain" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "segments" : [
+          {
+            "html" : false,
+            "text" : "Hello world, this is truncated data"
+          }
+        ]
+      },
+      "senderName" : "Alex Sender",
+      "shortDate" : "2024-01-15",
+      "sourceFile" : "bodies",
+      "subject" : "Damaged base64",
+      "to" : "Robin Reader <robin@example.com>"
+    },
+    {
+      "attachments" : [
+
+      ],
+      "cc" : null,
+      "date" : "2024-01-15T16:00:00Z",
+      "dateString" : "Mon, 15 Jan 2024 10:00:00 -0600",
+      "fileIndex" : 0,
+      "formattedDate" : "2024-01-15 10:00:00",
+      "from" : "Alex Sender <alex@example.com>",
+      "id" : 4,
+      "length" : 298,
+      "offset" : 972,
+      "preferHTML" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "layout" : {
+          "firstAttemptStalled" : false,
+          "pages" : 1,
+          "stalled" : false,
+          "truncated" : false
+        },
+        "pdfContent" : {
+          "runs" : [
+            "0+7 HelveticaNeue-Bold@16.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=12.0",
+            "7+110 HelveticaNeue@10.0 color=0.333/0.333/0.333/1.000 align=0 indent=0.0/0.0 spacing=4.0",
+            "117+50 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "UTF-8\n\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\n\nMessage:\nEmoji 😀 👨‍👩‍👧, 中文, العربية, עברית, zero​width\n"
+        },
+        "previewContent" : {
+          "runs" : [
+            "0+49 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "Emoji 😀 👨‍👩‍👧, 中文, العربية, עברית, zero​width"
+        },
+        "segments" : [
+          {
+            "html" : false,
+            "text" : "Emoji 😀 👨‍👩‍👧, 中文, العربية, עברית, zero​width\n\n"
+          }
+        ]
+      },
+      "preferPlain" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "segments" : [
+          {
+            "html" : false,
+            "text" : "Emoji 😀 👨‍👩‍👧, 中文, العربية, עברית, zero​width\n\n"
+          }
+        ]
+      },
+      "senderName" : "Alex Sender",
+      "shortDate" : "2024-01-15",
+      "sourceFile" : "bodies",
+      "subject" : "UTF-8",
+      "to" : "Robin Reader <robin@example.com>"
+    },
+    {
+      "attachments" : [
+
+      ],
+      "cc" : null,
+      "date" : "2024-01-15T16:00:00Z",
+      "dateString" : "Mon, 15 Jan 2024 10:00:00 -0600",
+      "fileIndex" : 0,
+      "formattedDate" : "2024-01-15 10:00:00",
+      "from" : "Alex Sender <alex@example.com>",
+      "id" : 5,
+      "length" : 252,
+      "offset" : 1270,
+      "preferHTML" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "layout" : {
+          "firstAttemptStalled" : false,
+          "pages" : 1,
+          "stalled" : false,
+          "truncated" : false
+        },
+        "pdfContent" : {
+          "runs" : [
+            "0+14 HelveticaNeue-Bold@16.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=12.0",
+            "14+110 HelveticaNeue@10.0 color=0.333/0.333/0.333/1.000 align=0 indent=0.0/0.0 spacing=4.0",
+            "124+20 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "Windows-1252\n\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\n\nMessage:\n“Smart quotes” – €5\n"
+        },
+        "previewContent" : {
+          "runs" : [
+            "0+19 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "“Smart quotes” – €5"
+        },
+        "segments" : [
+          {
+            "html" : false,
+            "text" : "“Smart quotes” – €5\n\n"
+          }
+        ]
+      },
+      "preferPlain" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "segments" : [
+          {
+            "html" : false,
+            "text" : "“Smart quotes” – €5\n\n"
+          }
+        ]
+      },
+      "senderName" : "Alex Sender",
+      "shortDate" : "2024-01-15",
+      "sourceFile" : "bodies",
+      "subject" : "Windows-1252",
+      "to" : "Robin Reader <robin@example.com>"
+    },
+    {
+      "attachments" : [
+
+      ],
+      "cc" : null,
+      "date" : "2024-01-15T16:00:00Z",
+      "dateString" : "Mon, 15 Jan 2024 10:00:00 -0600",
+      "fileIndex" : 0,
+      "formattedDate" : "2024-01-15 10:00:00",
+      "from" : "Alex Sender <alex@example.com>",
+      "id" : 6,
+      "length" : 250,
+      "offset" : 1522,
+      "preferHTML" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "layout" : {
+          "firstAttemptStalled" : false,
+          "pages" : 1,
+          "stalled" : false,
+          "truncated" : false
+        },
+        "pdfContent" : {
+          "runs" : [
+            "0+15 HelveticaNeue-Bold@16.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=12.0",
+            "15+110 HelveticaNeue@10.0 color=0.333/0.333/0.333/1.000 align=0 indent=0.0/0.0 spacing=4.0",
+            "125+19 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "Latin-1 label\n\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\n\nMessage:\n“mislabelled” café\n"
+        },
+        "previewContent" : {
+          "runs" : [
+            "0+18 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "“mislabelled” café"
+        },
+        "segments" : [
+          {
+            "html" : false,
+            "text" : "“mislabelled” café\n\n"
+          }
+        ]
+      },
+      "preferPlain" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "segments" : [
+          {
+            "html" : false,
+            "text" : "“mislabelled” café\n\n"
+          }
+        ]
+      },
+      "senderName" : "Alex Sender",
+      "shortDate" : "2024-01-15",
+      "sourceFile" : "bodies",
+      "subject" : "Latin-1 label",
+      "to" : "Robin Reader <robin@example.com>"
+    },
+    {
+      "attachments" : [
+
+      ],
+      "cc" : null,
+      "date" : "2024-01-15T16:00:00Z",
+      "dateString" : "Mon, 15 Jan 2024 10:00:00 -0600",
+      "fileIndex" : 0,
+      "formattedDate" : "2024-01-15 10:00:00",
+      "from" : "Alex Sender <alex@example.com>",
+      "id" : 7,
+      "length" : 251,
+      "offset" : 1772,
+      "preferHTML" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "layout" : {
+          "firstAttemptStalled" : false,
+          "pages" : 1,
+          "stalled" : false,
+          "truncated" : false
+        },
+        "pdfContent" : {
+          "runs" : [
+            "0+13 HelveticaNeue-Bold@16.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=12.0",
+            "13+110 HelveticaNeue@10.0 color=0.333/0.333/0.333/1.000 align=0 indent=0.0/0.0 spacing=4.0",
+            "123+8 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "ISO-2022-JP\n\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\n\nMessage:\nこんにちは世界\n"
+        },
+        "previewContent" : {
+          "runs" : [
+            "0+7 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "こんにちは世界"
+        },
+        "segments" : [
+          {
+            "html" : false,
+            "text" : "こんにちは世界\n\n"
+          }
+        ]
+      },
+      "preferPlain" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "segments" : [
+          {
+            "html" : false,
+            "text" : "こんにちは世界\n\n"
+          }
+        ]
+      },
+      "senderName" : "Alex Sender",
+      "shortDate" : "2024-01-15",
+      "sourceFile" : "bodies",
+      "subject" : "ISO-2022-JP",
+      "to" : "Robin Reader <robin@example.com>"
+    },
+    {
+      "attachments" : [
+
+      ],
+      "cc" : null,
+      "date" : "2024-01-15T16:00:00Z",
+      "dateString" : "Mon, 15 Jan 2024 10:00:00 -0600",
+      "fileIndex" : 0,
+      "formattedDate" : "2024-01-15 10:00:00",
+      "from" : "Alex Sender <alex@example.com>",
+      "id" : 8,
+      "length" : 227,
+      "offset" : 2023,
+      "preferHTML" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "layout" : {
+          "firstAttemptStalled" : false,
+          "pages" : 1,
+          "stalled" : false,
+          "truncated" : false
+        },
+        "pdfContent" : {
+          "runs" : [
+            "0+8 HelveticaNeue-Bold@16.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=12.0",
+            "8+110 HelveticaNeue@10.0 color=0.333/0.333/0.333/1.000 align=0 indent=0.0/0.0 spacing=4.0",
+            "118+7 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "KOI8-R\n\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\n\nMessage:\nПривет\n"
+        },
+        "previewContent" : {
+          "runs" : [
+            "0+6 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "Привет"
+        },
+        "segments" : [
+          {
+            "html" : false,
+            "text" : "Привет\n\n"
+          }
+        ]
+      },
+      "preferPlain" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "segments" : [
+          {
+            "html" : false,
+            "text" : "Привет\n\n"
+          }
+        ]
+      },
+      "senderName" : "Alex Sender",
+      "shortDate" : "2024-01-15",
+      "sourceFile" : "bodies",
+      "subject" : "KOI8-R",
+      "to" : "Robin Reader <robin@example.com>"
+    },
+    {
+      "attachments" : [
+
+      ],
+      "cc" : null,
+      "date" : "2024-01-15T16:00:00Z",
+      "dateString" : "Mon, 15 Jan 2024 10:00:00 -0600",
+      "fileIndex" : 0,
+      "formattedDate" : "2024-01-15 10:00:00",
+      "from" : "Alex Sender <alex@example.com>",
+      "id" : 9,
+      "length" : 234,
+      "offset" : 2250,
+      "preferHTML" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "layout" : {
+          "firstAttemptStalled" : false,
+          "pages" : 1,
+          "stalled" : false,
+          "truncated" : false
+        },
+        "pdfContent" : {
+          "runs" : [
+            "0+11 HelveticaNeue-Bold@16.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=12.0",
+            "11+110 HelveticaNeue@10.0 color=0.333/0.333/0.333/1.000 align=0 indent=0.0/0.0 spacing=4.0",
+            "121+12 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "Bad UTF-8\n\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\n\nMessage:\ngood �� bad\n"
+        },
+        "previewContent" : {
+          "runs" : [
+            "0+11 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "good �� bad"
+        },
+        "segments" : [
+          {
+            "html" : false,
+            "text" : "good �� bad\n\n"
+          }
+        ]
+      },
+      "preferPlain" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "segments" : [
+          {
+            "html" : false,
+            "text" : "good �� bad\n\n"
+          }
+        ]
+      },
+      "senderName" : "Alex Sender",
+      "shortDate" : "2024-01-15",
+      "sourceFile" : "bodies",
+      "subject" : "Bad UTF-8",
+      "to" : "Robin Reader <robin@example.com>"
+    },
+    {
+      "attachments" : [
+
+      ],
+      "cc" : null,
+      "date" : "2024-01-15T16:00:00Z",
+      "dateString" : "Mon, 15 Jan 2024 10:00:00 -0600",
+      "fileIndex" : 0,
+      "formattedDate" : "2024-01-15 10:00:00",
+      "from" : "Alex Sender <alex@example.com>",
+      "id" : 10,
+      "length" : 237,
+      "offset" : 2484,
+      "preferHTML" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "layout" : {
+          "firstAttemptStalled" : false,
+          "pages" : 1,
+          "stalled" : false,
+          "truncated" : false
+        },
+        "pdfContent" : {
+          "runs" : [
+            "0+17 HelveticaNeue-Bold@16.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=12.0",
+            "17+110 HelveticaNeue@10.0 color=0.333/0.333/0.333/1.000 align=0 indent=0.0/0.0 spacing=4.0",
+            "127+5 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "Unknown charset\n\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\n\nMessage:\ncafé\n"
+        },
+        "previewContent" : {
+          "runs" : [
+            "0+4 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "café"
+        },
+        "segments" : [
+          {
+            "html" : false,
+            "text" : "café\n\n"
+          }
+        ]
+      },
+      "preferPlain" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "segments" : [
+          {
+            "html" : false,
+            "text" : "café\n\n"
+          }
+        ]
+      },
+      "senderName" : "Alex Sender",
+      "shortDate" : "2024-01-15",
+      "sourceFile" : "bodies",
+      "subject" : "Unknown charset",
+      "to" : "Robin Reader <robin@example.com>"
+    },
+    {
+      "attachments" : [
+
+      ],
+      "cc" : null,
+      "date" : "2024-01-15T16:00:00Z",
+      "dateString" : "Mon, 15 Jan 2024 10:00:00 -0600",
+      "fileIndex" : 0,
+      "formattedDate" : "2024-01-15 10:00:00",
+      "from" : "Alex Sender <alex@example.com>",
+      "id" : 11,
+      "length" : 207,
+      "offset" : 2721,
+      "preferHTML" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "layout" : {
+          "firstAttemptStalled" : false,
+          "pages" : 1,
+          "stalled" : false,
+          "truncated" : false
+        },
+        "pdfContent" : {
+          "runs" : [
+            "0+17 HelveticaNeue-Bold@16.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=12.0",
+            "17+110 HelveticaNeue@10.0 color=0.333/0.333/0.333/1.000 align=0 indent=0.0/0.0 spacing=4.0",
+            "127+19 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "No content type\n\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\n\nMessage:\nImplied plain text\n"
+        },
+        "previewContent" : {
+          "runs" : [
+            "0+18 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "Implied plain text"
+        },
+        "segments" : [
+          {
+            "html" : false,
+            "text" : "Implied plain text\n\n"
+          }
+        ]
+      },
+      "preferPlain" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "segments" : [
+          {
+            "html" : false,
+            "text" : "Implied plain text\n\n"
+          }
+        ]
+      },
+      "senderName" : "Alex Sender",
+      "shortDate" : "2024-01-15",
+      "sourceFile" : "bodies",
+      "subject" : "No content type",
+      "to" : "Robin Reader <robin@example.com>"
+    },
+    {
+      "attachments" : [
+
+      ],
+      "cc" : null,
+      "date" : "2024-01-15T16:00:00Z",
+      "dateString" : "Mon, 15 Jan 2024 10:00:00 -0600",
+      "fileIndex" : 0,
+      "formattedDate" : "2024-01-15 10:00:00",
+      "from" : "Alex Sender <alex@example.com>",
+      "id" : 12,
+      "length" : 278,
+      "offset" : 2928,
+      "preferHTML" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "layout" : {
+          "firstAttemptStalled" : false,
+          "pages" : 1,
+          "stalled" : false,
+          "truncated" : false
+        },
+        "pdfContent" : {
+          "runs" : [
+            "0+24 HelveticaNeue-Bold@16.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=12.0",
+            "24+110 HelveticaNeue@10.0 color=0.333/0.333/0.333/1.000 align=0 indent=0.0/0.0 spacing=4.0",
+            "134+4 HelveticaNeue-Bold@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "138+5 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "143+1 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "HTML labelled as plain\n\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\n\nMessage:\nBold text\n"
+        },
+        "previewContent" : {
+          "runs" : [
+            "0+4 HelveticaNeue-Bold@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "4+5 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0"
+          ],
+          "text" : "Bold text"
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : "<html><body><b>Bold</b> text</body></html>\n\n"
+          }
+        ]
+      },
+      "preferPlain" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : "<html><body><b>Bold</b> text</body></html>\n\n"
+          }
+        ]
+      },
+      "senderName" : "Alex Sender",
+      "shortDate" : "2024-01-15",
+      "sourceFile" : "bodies",
+      "subject" : "HTML labelled as plain",
+      "to" : "Robin Reader <robin@example.com>"
+    },
+    {
+      "attachments" : [
+        "attachment-1.bin"
+      ],
+      "cc" : null,
+      "date" : "2024-01-15T16:00:00Z",
+      "dateString" : "Mon, 15 Jan 2024 10:00:00 -0600",
+      "fileIndex" : 0,
+      "formattedDate" : "2024-01-15 10:00:00",
+      "from" : "Alex Sender <alex@example.com>",
+      "id" : 13,
+      "length" : 276,
+      "offset" : 3206,
+      "preferHTML" : {
+        "attachments" : [
+          {
+            "bytes" : 9,
+            "charset" : null,
+            "merges" : false,
+            "name" : "attachment-1.bin",
+            "sha256" : "9731877356f0f905076ab2599539e76a9c8779543d5ee3689f29b7ee70c51ea9",
+            "type" : "application/octet-stream"
+          }
+        ],
+        "inlineImages" : {
+
+        },
+        "layout" : {
+          "firstAttemptStalled" : false,
+          "pages" : 1,
+          "stalled" : false,
+          "truncated" : false
+        },
+        "pdfContent" : {
+          "runs" : [
+            "0+18 HelveticaNeue-Bold@16.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=12.0",
+            "18+140 HelveticaNeue@10.0 color=0.333/0.333/0.333/1.000 align=0 indent=0.0/0.0 spacing=4.0",
+            "158+13 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "Unsupported type\n\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nAttachments: attachment-1.bin\n\nMessage:\n(No content)\n"
+        },
+        "previewContent" : {
+          "runs" : [
+            "0+12 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "(No content)"
+        },
+        "segments" : [
+
+        ]
+      },
+      "preferPlain" : {
+        "attachments" : [
+          {
+            "bytes" : 9,
+            "charset" : null,
+            "merges" : false,
+            "name" : "attachment-1.bin",
+            "sha256" : "9731877356f0f905076ab2599539e76a9c8779543d5ee3689f29b7ee70c51ea9",
+            "type" : "application/octet-stream"
+          }
+        ],
+        "inlineImages" : {
+
+        },
+        "segments" : [
+
+        ]
+      },
+      "senderName" : "Alex Sender",
+      "shortDate" : "2024-01-15",
+      "sourceFile" : "bodies",
+      "subject" : "Unsupported type",
+      "to" : "Robin Reader <robin@example.com>"
+    },
+    {
+      "attachments" : [
+
+      ],
+      "cc" : null,
+      "date" : "2024-01-15T16:00:00Z",
+      "dateString" : "Mon, 15 Jan 2024 10:00:00 -0600",
+      "fileIndex" : 0,
+      "formattedDate" : "2024-01-15 10:00:00",
+      "from" : "Alex Sender <alex@example.com>",
+      "id" : 14,
+      "length" : 234,
+      "offset" : 3482,
+      "preferHTML" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "layout" : {
+          "firstAttemptStalled" : false,
+          "pages" : 1,
+          "stalled" : false,
+          "truncated" : false
+        },
+        "pdfContent" : {
+          "runs" : [
+            "0+17 HelveticaNeue-Bold@16.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=12.0",
+            "17+110 HelveticaNeue@10.0 color=0.333/0.333/0.333/1.000 align=0 indent=0.0/0.0 spacing=4.0",
+            "127+13 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "Whitespace only\n\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\n\nMessage:\n(No content)\n"
+        },
+        "previewContent" : {
+          "runs" : [
+            "0+12 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "(No content)"
+        },
+        "segments" : [
+
+        ]
+      },
+      "preferPlain" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "segments" : [
+
+        ]
+      },
+      "senderName" : "Alex Sender",
+      "shortDate" : "2024-01-15",
+      "sourceFile" : "bodies",
+      "subject" : "Whitespace only",
+      "to" : "Robin Reader <robin@example.com>"
+    },
+    {
+      "attachments" : [
+
+      ],
+      "cc" : null,
+      "date" : "2024-01-15T16:00:00Z",
+      "dateString" : "Mon, 15 Jan 2024 10:00:00 -0600",
+      "fileIndex" : 0,
+      "formattedDate" : "2024-01-15 10:00:00",
+      "from" : "Alex Sender <alex@example.com>",
+      "id" : 15,
+      "length" : 5232,
+      "offset" : 3716,
+      "preferHTML" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "layout" : {
+          "firstAttemptStalled" : false,
+          "pages" : 2,
+          "stalled" : false,
+          "truncated" : false
+        },
+        "pdfContent" : {
+          "runs" : [
+            "0+20 HelveticaNeue-Bold@16.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=12.0",
+            "20+110 HelveticaNeue@10.0 color=0.333/0.333/0.333/1.000 align=0 indent=0.0/0.0 spacing=4.0",
+            "130+5001 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "Long unbroken line\n\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\n\nMessage:\nxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n"
+        },
+        "previewContent" : {
+          "runs" : [
+            "0+5000 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+        },
+        "segments" : [
+          {
+            "html" : false,
+            "text" : "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n\n"
+          }
+        ]
+      },
+      "preferPlain" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "segments" : [
+          {
+            "html" : false,
+            "text" : "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n\n"
+          }
+        ]
+      },
+      "senderName" : "Alex Sender",
+      "shortDate" : "2024-01-15",
+      "sourceFile" : "bodies",
+      "subject" : "Long unbroken line",
+      "to" : "Robin Reader <robin@example.com>"
+    }
+  ],
+  "searches" : {
+    "<b>" : [
+      "12"
+    ],
+    "body" : [
+      "2",
+      "12"
+    ],
+    "CAFE" : [
+      "1",
+      "6",
+      "10"
+    ],
+    "needle-attached" : [
+
+    ],
+    "needle-copy" : [
+
+    ],
+    "needle-early" : [
+
+    ],
+    "needle-late" : [
+
+    ],
+    "needle-split" : [
+
+    ],
+    "tail-marker" : [
+
+    ]
+  },
+  "skipped" : 0
+}

@@ -8,6 +8,7 @@
 import SwiftUI
 import Combine
 import UniformTypeIdentifiers
+import MailboxKit
 
 /// Carries a value that is handed from a background task to the main actor
 /// exactly once.

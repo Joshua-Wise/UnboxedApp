@@ -1,0 +1,167 @@
+{
+  "failures" : [
+
+  ],
+  "files" : {
+    "dates.zip.contents/000001_Date 00_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Date 00\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\ndate: Mon, 15 Jan 2024 10:00:00 -0600"
+      ],
+      "title" : "Date 00"
+    },
+    "dates.zip.contents/000002_Date 01_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Date 01\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 08:30:00\nMessage:\ndate: Mon, 15 Jan 2024 23:30:00 +0900"
+      ],
+      "title" : "Date 01"
+    },
+    "dates.zip.contents/000003_Date 02_2024-07-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Date 02\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-07-15 07:05:00\nMessage:\ndate: 15 Jul 2024 08:05 EDT"
+      ],
+      "title" : "Date 02"
+    },
+    "dates.zip.contents/000004_Date 03_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Date 03\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 04:00:00\nMessage:\ndate: Mon, 15 Jan 24 10:00:00 GMT"
+      ],
+      "title" : "Date 03"
+    },
+    "dates.zip.contents/000005_Date 04_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Date 04\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 04:00:00\nMessage:\ndate: Mon, 15 Jan 2024 10:00:00 +0000 (UTC)"
+      ],
+      "title" : "Date 04"
+    },
+    "dates.zip.contents/000006_Date 05_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Date 05\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 04:00:00\nMessage:\ndate: 2024-01-15 10:00:00"
+      ],
+      "title" : "Date 05"
+    },
+    "dates.zip.contents/000007_Date 06_2024-03-10_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Date 06\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-03-10 03:30:00\nMessage:\ndate: Sun, 10 Mar 2024 02:30:00 -0600"
+      ],
+      "title" : "Date 06"
+    },
+    "dates.zip.contents/000008_Date 07_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Date 07\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 04:00:00\nMessage:\ndate: Mon, 15 Jan 2024 10:00:00"
+      ],
+      "title" : "Date 07"
+    },
+    "dates.zip.contents/000009_Date 08_1986-01-01_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Date 08\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 1986-01-01 02:00:00\nMessage:\ndate: Tue, 31 Dec 1985 23:59:60 PST"
+      ],
+      "title" : "Date 08"
+    },
+    "dates.zip.contents/000010_Date 09_Mon, 99 Fo_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Date 09\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: Mon, 99 Foo 2024 10:00:00 +0000\nMessage:\ndate: Mon, 99 Foo 2024 10:00:00 +0000"
+      ],
+      "title" : "Date 09"
+    },
+    "dates.zip.contents/000011_Date 10_yesterday_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Date 10\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: yesterday\nMessage:\ndate: yesterday"
+      ],
+      "title" : "Date 10"
+    },
+    "dates.zip.contents/000012_Date 11_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Date 11\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 04:00:00\nMessage:\ndate: Mon Jan 15 10:00:00 2024"
+      ],
+      "title" : "Date 11"
+    },
+    "dates.zip.contents/000013_Date 12_untitled_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Date 12\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nMessage:\ndate: None"
+      ],
+      "title" : "Date 12"
+    },
+    "dates.zip.contents/000014_Date 13_untitled_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Date 13\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nMessage:\ndate:"
+      ],
+      "title" : "Date 13"
+    }
+  },
+  "pageCount" : 14,
+  "pdfCount" : 14,
+  "unsavedArchive" : false,
+  "warnings" : [
+
+  ]
+}

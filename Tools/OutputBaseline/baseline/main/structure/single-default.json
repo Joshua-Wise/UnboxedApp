@@ -1,0 +1,31 @@
+{
+  "failures" : [
+
+  ],
+  "files" : {
+    "structure.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 8,
+      "text" : [
+        "Email 1: First\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nHello.\nFrom here on this is body text.\nFrom the desk of Alex\n>From quoted line",
+        "Email 3: Second\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nLine one\nLine two with spaces\nAfter blank lines\ntabbed",
+        "Email 4: Separator without a time\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nBody",
+        "Email 5: Third\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nBody has a false separator:",
+        "Email 6: (No Subject)\nMessage:\nstill going",
+        "Email 7: Empty body\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\n(No content)",
+        "Email 8: No blank line after headers\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nThis line is not a header\nRest of body",
+        "Email 9: Last\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nThe end"
+      ],
+      "title" : "structure"
+    }
+  },
+  "pageCount" : 8,
+  "pdfCount" : 1,
+  "unsavedArchive" : false,
+  "warnings" : [
+
+  ]
+}

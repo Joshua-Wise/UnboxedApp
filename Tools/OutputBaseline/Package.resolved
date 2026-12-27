@@ -1,0 +1,15 @@
+{
+  "originHash" : "82adbd054e036115d989280e9c7bacbda0dfd46ef5443919820699808776787d",
+  "pins" : [
+    {
+      "identity" : "mailboxkit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Joshua-Wise/MailboxKit.git",
+      "state" : {
+        "revision" : "db6a9c6a1c2307cbb82d38ab29313239396b825e",
+        "version" : "0.1.0"
+      }
+    }
+  ],
+  "version" : 3
+}

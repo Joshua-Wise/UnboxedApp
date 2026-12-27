@@ -1,0 +1,127 @@
+{
+  "emails" : 1,
+  "messages" : [
+    {
+      "attachments" : [
+
+      ],
+      "cc" : null,
+      "date" : "2024-01-15T16:00:00Z",
+      "dateString" : "Mon, 15 Jan 2024 10:00:00 -0600",
+      "fileIndex" : 0,
+      "formattedDate" : "2024-01-15 10:00:00",
+      "from" : "Alex Sender <alex@example.com>",
+      "id" : 1,
+      "length" : 3219447,
+      "offset" : 0,
+      "preferHTML" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "layout" : {
+          "firstAttemptStalled" : false,
+          "pages" : 107,
+          "stalled" : false,
+          "truncated" : false
+        },
+        "pdfContent" : {
+          "runs" : [
+            "0+25 HelveticaNeue-Bold@16.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=12.0",
+            "25+110 HelveticaNeue@10.0 color=0.333/0.333/0.333/1.000 align=0 indent=0.0/0.0 spacing=4.0",
+            "135+179050 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0",
+            "179185+1 HelveticaNeue@10.0 color=0.000/0.000/0.000/1.000 align=0 indent=0.0/0.0 spacing=2.0"
+          ],
+          "text" : {
+            "characters" : 179186,
+            "end" : "002980.\n\nThe quick brown fox jumps over the lazy dog, line 0002981.\n\nThe quick brown fox jumps over the lazy dog, line 0002982.\n\n[Content truncated: showing the first 3 million of 3219213 characters]\n",
+            "sha256" : "c5ec441d8a9499072a725b8a72d1cf79079f52289661fad337c4c5c9730a7c49",
+            "start" : "Body over three million\n\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:0",
+            "utf16" : 179186
+          }
+        },
+        "previewContent" : {
+          "runs" : [
+            "0+18010 HelveticaNeue@13.0 color=0.000/0.000/0.000/1.000 align=4 indent=0.0/0.0 spacing=0.0"
+          ],
+          "text" : {
+            "characters" : 18010,
+            "end" : "0000296.\n\nThe quick brown fox jumps over the lazy dog, line 0000297.\n\nThe quick brown fox jumps over the lazy dog, line 0000298.\n\n[Content truncated: showing the first 0 million of 3219213 characters]",
+            "sha256" : "b3d5e01228be618d066948137bf4efef3fe4f96071003c022229d719bd3e38f4",
+            "start" : "The quick brown fox jumps over the lazy dog, line 0000000.\n\nThe quick brown fox jumps over the lazy dog, line 0000001.\n\n",
+            "utf16" : 18010
+          }
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : {
+              "characters" : 3000072,
+              "end" : "                   \n<p>The quick brown fox jumps over the lazy dog, line 0002982.</p>                                           \n\n[Content truncated: showing the first 3 million of 3219213 characters]",
+              "sha256" : "fa60880b31fd3d79460a1bc081159f155ced982bdf76e5f807819e1c8bfb7b19",
+              "start" : "<p>The quick brown fox jumps over the lazy dog, line 0000000.</p>                                                       ",
+              "utf16" : 3000072
+            }
+          }
+        ]
+      },
+      "preferPlain" : {
+        "attachments" : [
+
+        ],
+        "inlineImages" : {
+
+        },
+        "segments" : [
+          {
+            "html" : true,
+            "text" : {
+              "characters" : 3000072,
+              "end" : "                   \n<p>The quick brown fox jumps over the lazy dog, line 0002982.</p>                                           \n\n[Content truncated: showing the first 3 million of 3219213 characters]",
+              "sha256" : "fa60880b31fd3d79460a1bc081159f155ced982bdf76e5f807819e1c8bfb7b19",
+              "start" : "<p>The quick brown fox jumps over the lazy dog, line 0000000.</p>                                                       ",
+              "utf16" : 3000072
+            }
+          }
+        ]
+      },
+      "senderName" : "Alex Sender",
+      "shortDate" : "2024-01-15",
+      "sourceFile" : "long-body",
+      "subject" : "Body over three million",
+      "to" : "Robin Reader <robin@example.com>"
+    }
+  ],
+  "searches" : {
+    "<b>" : [
+
+    ],
+    "body" : [
+
+    ],
+    "CAFE" : [
+
+    ],
+    "needle-attached" : [
+
+    ],
+    "needle-copy" : [
+
+    ],
+    "needle-early" : [
+
+    ],
+    "needle-late" : [
+
+    ],
+    "needle-split" : [
+
+    ],
+    "tail-marker" : [
+
+    ]
+  },
+  "skipped" : 0
+}

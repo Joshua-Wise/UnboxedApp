@@ -1,0 +1,47 @@
+{
+  "macOS" : "Version 26.7.1 (Build 25G241)",
+  "pages" : {
+    "attachments.zip.contents/000001_Text files_2024-01-15_Alex Sender.pdf" : [
+      "be7c334eb8e1d4e29c06b3c9c51f7d349aee947084eb05ee3e9be30084523984"
+    ],
+    "attachments.zip.contents/000002_Images_2024-01-15_Alex Sender.pdf" : [
+      "6dc3a7e018e36b29d8f71f8f9b96b178e8ec3688aea1a3344c3ec69e32279b52",
+      "147c1c25d8ec3025737f09b1635b9b2f8e40d344173ad7bc70c1b42a822375c7"
+    ],
+    "attachments.zip.contents/000003_Corrupt image_2024-01-15_Alex Sender.pdf" : [
+      "c958a9810417fa857549fc363ce16378b989e81437f45ad9061172e124a8598e"
+    ],
+    "attachments.zip.contents/000004_Other files_2024-01-15_Alex Sender.pdf" : [
+      "ebba269a630a98f81b14c274d48e9e275d54b16510d70def8fe5f96dcc933ee0"
+    ],
+    "attachments.zip.contents/000005_Forwarded message_2024-01-15_Alex Sender.pdf" : [
+      "2c8ef133a6fd91a30f08a7f10002fb8ae969d0702956018a1122905047311709"
+    ],
+    "attachments.zip.contents/000006_Same names_2024-01-15_Alex Sender.pdf" : [
+      "105d5952bc9473a306409a587feca7cd9971dbb24a06466d5f602015d5e5f698"
+    ],
+    "attachments.zip.contents/000007_Unnamed_2024-01-15_Alex Sender.pdf" : [
+      "652d260ae1e3c0568931d037958ae98d5fb77a4c0c44ba708f1702872d2c2772"
+    ],
+    "attachments.zip.contents/000008_Unsafe names_2024-01-15_Alex Sender.pdf" : [
+      "8113be0a2fbd9e409f4c0d8e77a28e29fdeccb0fd4bbeea404e21c19144aa905"
+    ],
+    "attachments.zip.contents/000009_Encoded names_2024-01-15_Alex Sender.pdf" : [
+      "85a5b90d941d3c658f1f1f923149e6bcf2405940e1073a50cd6f3ed23863446d"
+    ],
+    "attachments.zip.contents/000010_Only an attachment_2024-01-15_Alex Sender.pdf" : [
+      "aa8600ae0a52438090bbd18cd95c0a07b454b37c9ceb4e7f74851df348424338"
+    ],
+    "attachments.zip.contents/000011_Inline text with a name_2024-01-15_Alex Sender.pdf" : [
+      "df3f7942cb829ef63a9608ef376af943f393bbf2cfcdbc4101b9c6a815bc7aa3"
+    ],
+    "attachments.zip.contents/000012_Text over the merge limit_2024-01-15_Alex Sender.pdf" : [
+      "118ce6010c8cd307fbd7c18059eb4680905bdcac2b3963dcb5e98813a0ab9089",
+      "50118445afec92183b97604af89397d64e29d63b9086125118477b9b7d0a8842"
+    ],
+    "attachments.zip.contents/000013_Text at the merge limit_2024-01-15_Alex Sender.pdf" : [
+      "a54cd4988130a56efc634150cca06d92214c5c9ccdc0486ea1e09ef388e8c99d",
+      "15b88d38ef1e715e411df2fa4a133b2b566c93c39f5a752ed52dc1017665fe48"
+    ]
+  }
+}

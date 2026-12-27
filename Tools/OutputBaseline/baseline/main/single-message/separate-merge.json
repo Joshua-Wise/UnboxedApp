@@ -1,0 +1,24 @@
+{
+  "failures" : [
+
+  ],
+  "files" : {
+    "single-message.zip.contents/000001_Raw message_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "Raw message\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nNo separator line at all"
+      ],
+      "title" : "Raw message"
+    }
+  },
+  "pageCount" : 1,
+  "pdfCount" : 1,
+  "unsavedArchive" : false,
+  "warnings" : [
+
+  ]
+}

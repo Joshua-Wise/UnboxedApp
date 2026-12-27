@@ -1,0 +1,11 @@
+{
+  "macOS" : "Version 26.7.1 (Build 25G241)",
+  "pages" : {
+    "many-messages.pdf" : {
+      "count" : 1500,
+      "first" : "16bbb8ecedb18413dcb5894a0142fc95d3779d5e1d463e5c32fad2a81b889689",
+      "last" : "9ffc537a235f641c75b3556d910274e87b232483afb47ea215eb38630e0d89a8",
+      "sha256" : "655477c98e6c62940b8d439306830c95852ae6b3cac5ffb64619c70edbf36f9f"
+    }
+  }
+}

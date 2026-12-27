@@ -1,0 +1,26 @@
+{
+  "macOS" : "Version 26.7.1 (Build 25G241)",
+  "pages" : {
+    "layout.zip.contents/000001_Several pages_2024-01-15_Alex Sender.pdf" : [
+      "e668804db05516d373f8b051e90c3fb1f3d8679a2d0ca85f4557d622c8252e27",
+      "82f3af6544bc7c65387d0a8621f3e581588d23a1218b67be6b7b98b241f108c7",
+      "95f74142232a99c63fd2d94cc39e95d5574404840d6ab429548e0abfc7555cdf",
+      "46a3319b981ed1acb73dc95acbba5b2e4e94063306d333f29968b08a5895569c",
+      "c7c44d1a0c137018937f8f30eadf8d7349feccce0d3be2348ab1ed4cbb365ce8"
+    ],
+    "layout.zip.contents/000002_Table row taller than a page_2024-01-15_Alex Sender.pdf" : [
+      "02e55f438f6bee797bb59d2a33491fcfdf63902cbe673a66dc64201ab86858ec",
+      "c24dbe3e65a97151a1e7e5586012e9f456940ff57503ac78f18f10f1b15f0621",
+      "7933c77c9e78f684839f9559b95bda8ded04d8dd54d8c5a0f3e98fddd12783b9"
+    ],
+    "layout.zip.contents/000003_Table over several pages_2024-01-15_Alex Sender.pdf" : [
+      "7caf36577c77e58ddcf6b0eebe8749e49f315209f5b762991075489c54d5564b",
+      "c070ea4f51e2f8a63afd2e87dedfd01af962a4444113e66d9d701c3271dc9c23",
+      "01dd08c26c7e126b4a5da122f51f296afa5500ee6ae359def081593d8eed2747",
+      "b920cf490096801452185199b80c666f0c4e18fbb4ce9b4b2007cf37acf51654"
+    ],
+    "layout.zip.contents/000004_Tall image_2024-01-15_Alex Sender.pdf" : [
+      "e80ea5e8b2d5f5f6d9edf6dad722a0e2bc535d3e0630983a95c879c2a496a867"
+    ]
+  }
+}

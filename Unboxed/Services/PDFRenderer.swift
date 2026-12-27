@@ -11,6 +11,8 @@
 //
 
 import AppKit
+import MailboxKit
+import MailboxKitAppKit
 
 nonisolated enum PDFPageMetrics {
     /// US Letter at 72 DPI.
@@ -39,26 +41,6 @@ nonisolated final class EmailLayout {
         layoutManager.allowsNonContiguousLayout = false
         layoutManager.usesFontLeading = true
         storage.addLayoutManager(layoutManager)
-    }
-}
-
-/// Fonts used for rendered email text.
-///
-/// Helvetica Neue is used rather than the system font: shaping the system
-/// font takes a process-wide lock, which serialises layout across threads,
-/// and it embeds less compactly in PDFs.
-nonisolated enum EmailFonts {
-    static func regular(_ size: CGFloat) -> NSFont {
-        NSFont(name: "HelveticaNeue", size: size) ?? NSFont.systemFont(ofSize: size)
-    }
-
-    static func bold(_ size: CGFloat) -> NSFont {
-        NSFont(name: "HelveticaNeue-Bold", size: size) ?? NSFont.boldSystemFont(ofSize: size)
-    }
-
-    static func monospaced(_ size: CGFloat, bold: Bool) -> NSFont {
-        NSFont(name: bold ? "Menlo-Bold" : "Menlo-Regular", size: size)
-            ?? NSFont.monospacedSystemFont(ofSize: size, weight: bold ? .bold : .regular)
     }
 }
 

@@ -1,0 +1,51 @@
+{
+  "macOS" : "Version 26.7.1 (Build 25G241)",
+  "pages" : {
+    "bodies.zip.contents/000001_Quoted printable_2024-01-15_Alex Sender.pdf" : [
+      "f30cc2129c644149e25dd5aa7a3de5dcff27fdd4368babd796d02af0243b27e1"
+    ],
+    "bodies.zip.contents/000002_Base64_2024-01-15_Alex Sender.pdf" : [
+      "a431532efb36fa07d7de874ad4afa3de1375faac7d12e9db1fd01b1335a836d7"
+    ],
+    "bodies.zip.contents/000003_Damaged base64_2024-01-15_Alex Sender.pdf" : [
+      "53f63374ec6e87ad54ea3175e9ba8c08630d1638778b871df5cc2190d2a81fd5"
+    ],
+    "bodies.zip.contents/000004_UTF-8_2024-01-15_Alex Sender.pdf" : [
+      "98c574bbf7e14a02ca14a2e411c9d32eb1a6a9c08e2f2c365430b9d0fe429168"
+    ],
+    "bodies.zip.contents/000005_Windows-1252_2024-01-15_Alex Sender.pdf" : [
+      "5fe2e2fe18a37785fbdd557edf79f6601f227143b27a87cb5592db4484cbebaa"
+    ],
+    "bodies.zip.contents/000006_Latin-1 label_2024-01-15_Alex Sender.pdf" : [
+      "ee4293432c890f2fc0b582643b3421da0b71cd42488b537620c8db6ccf90e3d6"
+    ],
+    "bodies.zip.contents/000007_ISO-2022-JP_2024-01-15_Alex Sender.pdf" : [
+      "8c6545bf21f1d7458f7aa66e96a0f44d668e892586a2b3096026d2f6d273b521"
+    ],
+    "bodies.zip.contents/000008_KOI8-R_2024-01-15_Alex Sender.pdf" : [
+      "4377309ef7df3d727ebff609e7337d326deb8ce58010a42b5991803b274d0c75"
+    ],
+    "bodies.zip.contents/000009_Bad UTF-8_2024-01-15_Alex Sender.pdf" : [
+      "982d144b5973272438f688aa4f95ff0fe0a3518a56ab7391b578af636de8343a"
+    ],
+    "bodies.zip.contents/000010_Unknown charset_2024-01-15_Alex Sender.pdf" : [
+      "df993e3fef2d329ab27870bc74dc4dfc51f8e37e354bf338bd07f4d6b64c4997"
+    ],
+    "bodies.zip.contents/000011_No content type_2024-01-15_Alex Sender.pdf" : [
+      "4589c9f38b1efe99b313b995af845913eabd3deca00962c5552b00befe6b5943"
+    ],
+    "bodies.zip.contents/000012_HTML labelled as plain_2024-01-15_Alex Sender.pdf" : [
+      "5432bcc8058f2a0b978d0b842cbe796f12495e0f2c3e9810312e39b93f31a2a5"
+    ],
+    "bodies.zip.contents/000013_Unsupported type_2024-01-15_Alex Sender.pdf" : [
+      "03de62c36d9f6568e5ceb97c62da581dcbba3de6a1caa4eeac1c725605f3c6b7"
+    ],
+    "bodies.zip.contents/000014_Whitespace only_2024-01-15_Alex Sender.pdf" : [
+      "55ddc0a92880d4f971b290fb576efc96b97911acd850c3fbbd6b71e6c6b6ac99"
+    ],
+    "bodies.zip.contents/000015_Long unbroken line_2024-01-15_Alex Sender.pdf" : [
+      "b5fea9b4dd9399b17905c0ff7cf26345bef28d906797ad2578b19f4076430fc6",
+      "77a667b33763a85bfb5a35aa8f8dd0aa0cd53a9811dece4b698b6db155135b8e"
+    ]
+  }
+}

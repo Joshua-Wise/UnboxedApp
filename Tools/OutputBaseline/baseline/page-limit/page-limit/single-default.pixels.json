@@ -1,0 +1,11 @@
+{
+  "macOS" : "Version 26.7.1 (Build 25G241)",
+  "pages" : {
+    "page-limit.pdf" : {
+      "count" : 3000,
+      "first" : "ea6274c074652e6b9fc2829f16fa4b4be91744967d6248d6c38b3b4dd4db2ebd",
+      "last" : "b90220c8d14179a8f186e309f63713db3d71aaed2158c224b5491bed11941539",
+      "sha256" : "fcc87aae2202697d86178429a26b18eb2b7a1696c46f24a631c0212bb47a8bd8"
+    }
+  }
+}

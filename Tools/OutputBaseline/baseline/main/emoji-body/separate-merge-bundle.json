@@ -1,0 +1,24 @@
+{
+  "failures" : [
+
+  ],
+  "files" : {
+    "emoji-body.zip.contents/000001_Emoji body_2024-01-15_Alex Sender.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1,
+      "text" : [
+        "😀\nEmoji body\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\nStart\nTAIL-MARKER\n[Content truncated: showing the first 3 million of 3100044 characters]"
+      ],
+      "title" : "Emoji body"
+    }
+  },
+  "pageCount" : 1,
+  "pdfCount" : 1,
+  "unsavedArchive" : false,
+  "warnings" : [
+
+  ]
+}

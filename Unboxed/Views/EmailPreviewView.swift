@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import MailboxKit
 
 nonisolated enum EmailSortOrder: String, CaseIterable, Sendable {
     case dateDescending = "Date (Newest First)"

@@ -1,0 +1,28 @@
+{
+  "failures" : [
+
+  ],
+  "files" : {
+    "many-messages.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 1500,
+      "text" : {
+        "characters" : 414032,
+        "end" : " text text text text text text text text text text text text text text text text\ntext text text text text text text text text text text text text text text text text text text text text text text text",
+        "sha256" : "004fb68bf15f23fed95d97d04a6c7b7f4887a618aca4e89647b06aa141b16bc4",
+        "start" : "Email 1: Message 0000\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:0",
+        "utf16" : 414032
+      },
+      "title" : "many-messages"
+    }
+  },
+  "pageCount" : 1500,
+  "pdfCount" : 1,
+  "unsavedArchive" : false,
+  "warnings" : [
+
+  ]
+}

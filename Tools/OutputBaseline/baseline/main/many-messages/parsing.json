@@ -1,0 +1,37 @@
+{
+  "emails" : 1500,
+  "messagesSHA256" : "b08780c7e525a2febd0c4c9dbfef7fde4bd831cccdd7b0bf33c34a802a1959b7",
+  "searches" : {
+    "<b>" : [
+
+    ],
+    "body" : {
+      "count" : 1500,
+      "first" : "1",
+      "last" : "1500",
+      "sha256" : "b1b83b6aaac6e7efcfea1e57c877fb1705b838cd12f84a532889f4e882b8be8a"
+    },
+    "CAFE" : [
+
+    ],
+    "needle-attached" : [
+
+    ],
+    "needle-copy" : [
+
+    ],
+    "needle-early" : [
+
+    ],
+    "needle-late" : [
+
+    ],
+    "needle-split" : [
+
+    ],
+    "tail-marker" : [
+
+    ]
+  },
+  "skipped" : 0
+}

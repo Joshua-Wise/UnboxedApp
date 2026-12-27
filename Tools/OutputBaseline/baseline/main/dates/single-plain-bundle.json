@@ -1,0 +1,37 @@
+{
+  "failures" : [
+
+  ],
+  "files" : {
+    "dates.pdf" : {
+      "creator" : "Unboxed",
+      "links" : [
+
+      ],
+      "pages" : 14,
+      "text" : [
+        "Email 1: Date 00\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 10:00:00\nMessage:\ndate: Mon, 15 Jan 2024 10:00:00 -0600",
+        "Email 2: Date 01\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 08:30:00\nMessage:\ndate: Mon, 15 Jan 2024 23:30:00 +0900",
+        "Email 3: Date 02\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-07-15 07:05:00\nMessage:\ndate: 15 Jul 2024 08:05 EDT",
+        "Email 4: Date 03\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 04:00:00\nMessage:\ndate: Mon, 15 Jan 24 10:00:00 GMT",
+        "Email 5: Date 04\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 04:00:00\nMessage:\ndate: Mon, 15 Jan 2024 10:00:00 +0000 (UTC)",
+        "Email 6: Date 05\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 04:00:00\nMessage:\ndate: 2024-01-15 10:00:00",
+        "Email 7: Date 06\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-03-10 03:30:00\nMessage:\ndate: Sun, 10 Mar 2024 02:30:00 -0600",
+        "Email 8: Date 07\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 04:00:00\nMessage:\ndate: Mon, 15 Jan 2024 10:00:00",
+        "Email 9: Date 08\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 1986-01-01 02:00:00\nMessage:\ndate: Tue, 31 Dec 1985 23:59:60 PST",
+        "Email 10: Date 09\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: Mon, 99 Foo 2024 10:00:00 +0000\nMessage:\ndate: Mon, 99 Foo 2024 10:00:00 +0000",
+        "Email 11: Date 10\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: yesterday\nMessage:\ndate: yesterday",
+        "Email 12: Date 11\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nDate: 2024-01-15 04:00:00\nMessage:\ndate: Mon Jan 15 10:00:00 2024",
+        "Email 13: Date 12\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nMessage:\ndate: None",
+        "Email 14: Date 13\nFrom: Alex Sender <alex@example.com>\nTo: Robin Reader <robin@example.com>\nMessage:\ndate:"
+      ],
+      "title" : "dates"
+    }
+  },
+  "pageCount" : 14,
+  "pdfCount" : 1,
+  "unsavedArchive" : false,
+  "warnings" : [
+
+  ]
+}
